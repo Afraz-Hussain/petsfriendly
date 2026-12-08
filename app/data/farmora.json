@@ -1,0 +1,863 @@
+[
+  {
+    "id": 1,
+    "name": "Imported Zee Tag Applicator",
+    "category": "Tagging Tools",
+    "price_wholesale": 3200,
+    "price_retail": 4500,
+    "unit": "per piece",
+    "description": "Imported Zee tag applicator for ear tagging of livestock.",
+    "image": "imgs/farmapics/01_IMPORTED_ZEE_TAG_APPLICATOR.png"
+  },
+  {
+    "id": 2,
+    "name": "Steel Ring Applicator",
+    "category": "Tagging Tools",
+    "price_wholesale": 1000,
+    "price_retail": 1650,
+    "unit": "per piece",
+    "description": "Steel ring applicator for rubber ring castration and docking.",
+    "image": "imgs/farmapics/02_STEEL_RING_APPLICAOR.png"
+  },
+  {
+    "id": 3,
+    "name": "Plastic Rubber Ring Applicator",
+    "category": "Tagging Tools",
+    "price_wholesale": 650,
+    "price_retail": 1250,
+    "unit": "per piece",
+    "description": "Plastic rubber ring applicator for use in castration and tail docking.",
+    "image": "imgs/farmapics/03_PLAST_RUBBER_RING_APPLICATOR.png"
+  },
+  {
+    "id": 4,
+    "name": "Imported 2 in 1 Tag Pen",
+    "category": "Tagging Tools",
+    "price_wholesale": 1600,
+    "price_retail": 2200,
+    "unit": "per piece",
+    "description": "Imported 2-in-1 tag pen for marking and identification of animals.",
+    "image": "imgs/farmapics/04_IMPORTED_2_IN_1_TAG_PEN.png"
+  },
+  {
+    "id": 5,
+    "name": "Tag Pen",
+    "category": "Tagging Tools",
+    "price_wholesale": 1600,
+    "price_retail": 2200,
+    "unit": "per piece",
+    "description": "Tag pen for writing on animal ear tags.",
+    "image": "imgs/farmapics/17_TAG_PEN.png"
+  },
+  {
+    "id": 6,
+    "name": "Tag Applicator Ear",
+    "category": "Tagging Tools",
+    "price_wholesale": 1250,
+    "price_retail": 1600,
+    "unit": "per piece",
+    "description": "Ear tag applicator for cattle and livestock identification.",
+    "image": "imgs/farmapics/22_TAG_APPLICAOTR_EAR.png"
+  },
+  {
+    "id": 7,
+    "name": "Goat Neck Tag (Without Print)",
+    "category": "Tags",
+    "price_wholesale": 50,
+    "price_retail": 90,
+    "unit": "per piece",
+    "description": "Plain goat neck tag without any print.",
+    "image": "imgs/farmapics/31_GOAT_NECK_TAG.png"
+  },
+  {
+    "id": 8,
+    "name": "Goat Neck Tag (With Laser Print)",
+    "category": "Tags",
+    "price_wholesale": 70,
+    "price_retail": 100,
+    "unit": "per piece",
+    "description": "Goat neck tag with laser printing for customized identification.",
+    "image": "imgs/farmapics/31_GOAT_NECK_TAG.png"
+  },
+  {
+    "id": 9,
+    "name": "Customized Imported Zee Tag Large (With Laser Print)",
+    "category": "Tags",
+    "price_wholesale": 160,
+    "price_retail": 200,
+    "unit": "per piece",
+    "description": "Customized imported large Zee ear tag with laser print.",
+    "image": "imgs/farmapics/32_CUSTOMIED_IMPOTED_ZEE_TAG.png"
+  },
+  {
+    "id": 10,
+    "name": "Customized Imported Zee Tag Medium (With Laser Print)",
+    "category": "Tags",
+    "price_wholesale": 140,
+    "price_retail": 180,
+    "unit": "per piece",
+    "description": "Customized imported medium Zee ear tag with laser print.",
+    "image": "imgs/farmapics/32_CUSTOMIED_IMPOTED_ZEE_TAG.png"
+  },
+  {
+    "id": 11,
+    "name": "Customized Local Zee Tag (With Laser Print)",
+    "category": "Tags",
+    "price_wholesale": 90,
+    "price_retail": 140,
+    "unit": "per piece",
+    "description": "Customized locally made Zee ear tag with laser printing.",
+    "image": "imgs/farmapics/33_CUSTOMIED_LOCAL_ZEE_TAG.png"
+  },
+  {
+    "id": 12,
+    "name": "Customized Long Pin Tag (With Serial)",
+    "category": "Tags",
+    "price_wholesale": 25,
+    "price_retail": 50,
+    "unit": "per piece",
+    "description": "Customized long pin ear tag with serial number.",
+    "image": "imgs/farmapics/34_CUSTOMIED_LONG_PIN_TAG.png"
+  },
+  {
+    "id": 13,
+    "name": "Customized Small Pin Tag (With Serial)",
+    "category": "Tags",
+    "price_wholesale": 45,
+    "price_retail": 70,
+    "unit": "per piece",
+    "description": "Customized small pin ear tag with serial number.",
+    "image": "imgs/farmapics/35_CUSTOMIED_SMALL_PIN_TAG.png"
+  },
+  {
+    "id": 14,
+    "name": "Goat Nipple Premium",
+    "category": "Feeders & Nipples",
+    "price_wholesale": 60,
+    "price_retail": 120,
+    "unit": "per piece",
+    "description": "Premium quality goat nipple for bottle feeding of kids.",
+    "image": "imgs/farmapics/05_GOAT_NIPPLE_PREMIUM.png"
+  },
+  {
+    "id": 15,
+    "name": "Goat Nipples",
+    "category": "Feeders & Nipples",
+    "price_wholesale": 40,
+    "price_retail": 100,
+    "unit": "per piece",
+    "description": "Standard goat nipple for feeding young goats.",
+    "image": "imgs/farmapics/06_GOAT_NIPPLES.png"
+  },
+  {
+    "id": 16,
+    "name": "Small Calf Nipple",
+    "category": "Feeders & Nipples",
+    "price_wholesale": 26,
+    "price_retail": 80,
+    "unit": "per piece",
+    "description": "Small nipple designed for feeding young calves.",
+    "image": "imgs/farmapics/10_SMALL_CALF_NIPPLE.png"
+  },
+  {
+    "id": 17,
+    "name": "Large Calf Nipple",
+    "category": "Feeders & Nipples",
+    "price_wholesale": 33,
+    "price_retail": 100,
+    "unit": "per piece",
+    "description": "Large nipple for bottle feeding of older calves.",
+    "image": "imgs/farmapics/11_LARGE_CALF_NIPPLE.png"
+  },
+  {
+    "id": 18,
+    "name": "Premium Calf 3L Milk Feeder",
+    "category": "Feeders & Nipples",
+    "price_wholesale": 650,
+    "price_retail": 1000,
+    "unit": "per piece",
+    "description": "3-liter premium milk feeder bottle for calves.",
+    "image": "imgs/farmapics/37_PREMIUM_CALF_3L_MILK_FEEDER.png"
+  },
+  {
+    "id": 19,
+    "name": "Calf Feeder 2.5L",
+    "category": "Feeders & Nipples",
+    "price_wholesale": 450,
+    "price_retail": 700,
+    "unit": "per piece",
+    "description": "2.5-liter calf feeder bottle for milk feeding.",
+    "image": "imgs/farmapics/38_CALF_FEEDER_2_5L.png"
+  },
+  {
+    "id": 20,
+    "name": "Calf Feeder 1L",
+    "category": "Feeders & Nipples",
+    "price_wholesale": 250,
+    "price_retail": 400,
+    "unit": "per piece",
+    "description": "1-liter calf feeder bottle suitable for newborn calves.",
+    "image": "imgs/farmapics/39_CALF_FEEDER_1L.png"
+  },
+  {
+    "id": 21,
+    "name": "Easy Cow Feeder",
+    "category": "Feeders & Nipples",
+    "price_wholesale": 350,
+    "price_retail": 450,
+    "unit": "per piece",
+    "description": "Easy-use feeder bottle designed for cows.",
+    "image": "imgs/farmapics/41_EASY_COW_FEEDER.png"
+  },
+  {
+    "id": 22,
+    "name": "Easy Goat Feeder",
+    "category": "Feeders & Nipples",
+    "price_wholesale": 350,
+    "price_retail": 450,
+    "unit": "per piece",
+    "description": "Easy-use feeder bottle designed for goats.",
+    "image": "imgs/farmapics/42_EASY_GOAT_FEEDER.png"
+  },
+  {
+    "id": 23,
+    "name": "Single Feeder Holder",
+    "category": "Feeders & Nipples",
+    "price_wholesale": 120,
+    "price_retail": 170,
+    "unit": "per piece",
+    "description": "Single feeder holder to mount milk feeder bottles.",
+    "image": "imgs/farmapics/56_SINGLE_FEEDER_HOLDER.png"
+  },
+  {
+    "id": 24,
+    "name": "Folding Goat Feeder Holder",
+    "category": "Feeders & Nipples",
+    "price_wholesale": 4500,
+    "price_retail": 6000,
+    "unit": "per piece",
+    "description": "Foldable multi-slot feeder holder for goats.",
+    "image": "imgs/farmapics/57_FOLDING_GOAT_FEEDER_HOLDER.png"
+  },
+  {
+    "id": 25,
+    "name": "Brass Drencher Nozzle",
+    "category": "Drenching & Medication",
+    "price_wholesale": 450,
+    "price_retail": 650,
+    "unit": "per piece",
+    "description": "Brass nozzle for drenching guns used in oral medication of livestock.",
+    "image": "imgs/farmapics/07_BRASS_DRENCHER_NOZZLE.png"
+  },
+  {
+    "id": 26,
+    "name": "Drencher Gun 150ml",
+    "category": "Drenching & Medication",
+    "price_wholesale": 1100,
+    "price_retail": 1600,
+    "unit": "per piece",
+    "description": "150ml drencher gun for administering liquid medicine to animals.",
+    "image": "imgs/farmapics/09_DRINCHER_GUN.png"
+  },
+  {
+    "id": 27,
+    "name": "Drencher Gun 200ml",
+    "category": "Drenching & Medication",
+    "price_wholesale": 1150,
+    "price_retail": 1700,
+    "unit": "per piece",
+    "description": "200ml drencher gun for oral dosing of livestock.",
+    "image": "imgs/farmapics/09_DRINCHER_GUN.png"
+  },
+  {
+    "id": 28,
+    "name": "Drencher Gun 300ml",
+    "category": "Drenching & Medication",
+    "price_wholesale": 1200,
+    "price_retail": 1800,
+    "unit": "per piece",
+    "description": "300ml drencher gun for administering liquid medicine to large animals.",
+    "image": "imgs/farmapics/09_DRINCHER_GUN.png"
+  },
+  {
+    "id": 29,
+    "name": "Manual Balling Gun",
+    "category": "Drenching & Medication",
+    "price_wholesale": 1800,
+    "price_retail": 2500,
+    "unit": "per piece",
+    "description": "Manual balling gun for delivering boluses and tablets to livestock.",
+    "image": "imgs/farmapics/15_MANUAL_BALLING_GUN.png"
+  },
+  {
+    "id": 30,
+    "name": "Magnet Balling Gun (Small)",
+    "category": "Drenching & Medication",
+    "price_wholesale": 2200,
+    "price_retail": 3000,
+    "unit": "per piece",
+    "description": "Small magnet balling gun for administering magnets to prevent hardware disease in cattle.",
+    "image": "imgs/farmapics/15_MANUAL_BALLING_GUN.png"
+  },
+  
+  {
+    "id": 32,
+    "name": "Ralgero Injector Stainless Steel Single Dose",
+    "category": "Drenching & Medication",
+    "price_wholesale": 3200,
+    "price_retail": 4000,
+    "unit": "per piece",
+    "description": "Stainless steel single-dose Ralgero injector for growth implants in cattle.",
+    "image": "imgs/farmapics/59_RALGERO_INGECTOR_STAINLESS_STEEL_SINGLE_DOSE.png"
+  },
+  {
+    "id": 33,
+    "name": "Wollzentzenstift Sticks 20",
+    "category": "Drenching & Medication",
+    "price_wholesale": 1000,
+    "price_retail": 1500,
+    "unit": "per pack of 20",
+    "description": "Wollzentzenstift teat treatment sticks, pack of 20.",
+    "image": "imgs/farmapics/58_WOLLZENTZENSTIFT_STICKS_20.png"
+  },
+  {
+    "id": 34,
+    "name": "TPX Syringes (BD) 3ml",
+    "category": "Syringes & Needles",
+    "price_wholesale": 480,
+    "price_retail": 650,
+    "unit": "per piece",
+    "description": "BD TPX 3ml syringe for veterinary use.",
+    "image": "imgs/farmapics/29_TPX_SYRINGES_BD.png"
+  },
+  {
+    "id": 35,
+    "name": "TPX Syringes (BD) 5ml",
+    "category": "Syringes & Needles",
+    "price_wholesale": 500,
+    "price_retail": 680,
+    "unit": "per piece",
+    "description": "BD TPX 5ml syringe for veterinary use.",
+    "image": "imgs/farmapics/29_TPX_SYRINGES_BD.png"
+  },
+  {
+    "id": 36,
+    "name": "TPX Syringes (BD) 10ml",
+    "category": "Syringes & Needles",
+    "price_wholesale": 540,
+    "price_retail": 700,
+    "unit": "per piece",
+    "description": "BD TPX 10ml syringe for veterinary use.",
+    "image": "imgs/farmapics/29_TPX_SYRINGES_BD.png"
+  },
+  {
+    "id": 37,
+    "name": "TPX Syringes (BD) 20ml",
+    "category": "Syringes & Needles",
+    "price_wholesale": 580,
+    "price_retail": 750,
+    "unit": "per piece",
+    "description": "BD TPX 20ml syringe for veterinary use.",
+    "image": "imgs/farmapics/29_TPX_SYRINGES_BD.png"
+  },
+  {
+    "id": 38,
+    "name": "TPX Syringes (BD) 30ml",
+    "category": "Syringes & Needles",
+    "price_wholesale": 600,
+    "price_retail": 800,
+    "unit": "per piece",
+    "description": "BD TPX 30ml syringe for veterinary use.",
+    "image": "imgs/farmapics/29_TPX_SYRINGES_BD.png"
+  },
+  {
+    "id": 39,
+    "name": "TPX Syringes (BD) 50ml",
+    "category": "Syringes & Needles",
+    "price_wholesale": 630,
+    "price_retail": 850,
+    "unit": "per piece",
+    "description": "BD TPX 50ml syringe for veterinary use.",
+    "image": "imgs/farmapics/29_TPX_SYRINGES_BD.png"
+  },
+  {
+    "id": 40,
+    "name": "Imported Syringe 10ml",
+    "category": "Syringes & Needles",
+    "price_wholesale": 420,
+    "price_retail": 620,
+    "unit": "per piece",
+    "description": "Imported 10ml syringe for livestock injections.",
+    "image": "imgs/farmapics/46_IMPORTED_SYRINGES.png"
+  },
+  {
+    "id": 41,
+    "name": "Imported Syringe 20ml",
+    "category": "Syringes & Needles",
+    "price_wholesale": 440,
+    "price_retail": 650,
+    "unit": "per piece",
+    "description": "Imported 20ml syringe for livestock injections.",
+    "image": "imgs/farmapics/46_IMPORTED_SYRINGES.png"
+  },
+  {
+    "id": 42,
+    "name": "Imported Syringe 30ml",
+    "category": "Syringes & Needles",
+    "price_wholesale": 480,
+    "price_retail": 680,
+    "unit": "per piece",
+    "description": "Imported 30ml syringe for livestock injections.",
+    "image": "imgs/farmapics/46_IMPORTED_SYRINGES.png"
+  },
+  {
+    "id": 43,
+    "name": "Imported Syringe 50ml",
+    "category": "Syringes & Needles",
+    "price_wholesale": 520,
+    "price_retail": 720,
+    "unit": "per piece",
+    "description": "Imported 50ml syringe for livestock injections.",
+    "image": "imgs/farmapics/46_IMPORTED_SYRINGES.png"
+  },
+  {
+    "id": 44,
+    "name": "Needles (12pcs)",
+    "category": "Syringes & Needles",
+    "price_wholesale": 144,
+    "price_retail": 300,
+    "unit": "per pack of 12",
+    "description": "Veterinary needles, pack of 12 pieces.",
+    "image": "imgs/farmapics/62_NEEDLES.png"
+  },
+  {
+    "id": 45,
+    "name": "Castrator 9 inch",
+    "category": "Castration Tools",
+    "price_wholesale": 2000,
+    "price_retail": 2500,
+    "unit": "per piece",
+    "description": "9-inch castrator for livestock castration procedures.",
+    "image": "imgs/farmapics/08_CASTRATOR.png"
+  },
+  {
+    "id": 46,
+    "name": "Castrator 12 inch",
+    "category": "Castration Tools",
+    "price_wholesale": 3500,
+    "price_retail": 4200,
+    "unit": "per piece",
+    "description": "12-inch castrator for livestock castration procedures.",
+    "image": "imgs/farmapics/08_CASTRATOR.png"
+  },
+  {
+    "id": 47,
+    "name": "Castrator 14 inch",
+    "category": "Castration Tools",
+    "price_wholesale": 3700,
+    "price_retail": 4800,
+    "unit": "per piece",
+    "description": "14-inch castrator for livestock castration procedures.",
+    "image": "imgs/farmapics/08_CASTRATOR.png"
+  },
+  {
+    "id": 48,
+    "name": "Castrator 16 inch",
+    "category": "Castration Tools",
+    "price_wholesale": 4200,
+    "price_retail": 5000,
+    "unit": "per piece",
+    "description": "16-inch castrator for livestock castration procedures.",
+    "image": "imgs/farmapics/08_CASTRATOR.png"
+  },
+  {
+    "id": 49,
+    "name": "Castrator 18 inch",
+    "category": "Castration Tools",
+    "price_wholesale": 4500,
+    "price_retail": 5200,
+    "unit": "per piece",
+    "description": "18-inch castrator for livestock castration procedures.",
+    "image": "imgs/farmapics/08_CASTRATOR.png"
+  },
+  {
+    "id": 50,
+    "name": "Goat Auto Drinker Brass Valve",
+    "category": "Drinkers & Water Systems",
+    "price_wholesale": 1400,
+    "price_retail": 1900,
+    "unit": "per piece",
+    "description": "Automatic goat drinker with brass valve for continuous water supply.",
+    "image": "imgs/farmapics/12_GOAT_AUTO_DRINKER_BRASS_VLAVE.png"
+  },
+  {
+    "id": 51,
+    "name": "Goat Auto Drinker Plastic Valve",
+    "category": "Drinkers & Water Systems",
+    "price_wholesale": 825,
+    "price_retail": 1400,
+    "unit": "per piece",
+    "description": "Automatic goat drinker with plastic valve.",
+    "image": "imgs/farmapics/13_GOAT_AUTO_DRINKER_PLASTIC_VLAVE.png"
+  },
+  {
+    "id": 52,
+    "name": "Cow Auto Drinker",
+    "category": "Drinkers & Water Systems",
+    "price_wholesale": 3000,
+    "price_retail": 4500,
+    "unit": "per piece",
+    "description": "Automatic drinker for cows to ensure constant water availability.",
+    "image": "imgs/farmapics/20_COW_AUTO_DRINKER.png"
+  },
+  {
+    "id": 53,
+    "name": "Teet Dip Cup",
+    "category": "Milking & Udder Care",
+    "price_wholesale": 450,
+    "price_retail": 600,
+    "unit": "per piece",
+    "description": "Teat dip cup for pre- and post-milking teat disinfection.",
+    "image": "imgs/farmapics/40_TEET_DIP_CUP.png"
+  },
+  {
+    "id": 54,
+    "name": "Teet Plug",
+    "category": "Milking & Udder Care",
+    "price_wholesale": 10,
+    "price_retail": 30,
+    "unit": "per piece",
+    "description": "Teat plug for sealing teat canal to prevent mastitis.",
+    "image": "imgs/farmapics/18_TEET_PLUG.png"
+  },
+  {
+    "id": 55,
+    "name": "Teat Bistoury Cutter",
+    "category": "Milking & Udder Care",
+    "price_wholesale": 400,
+    "price_retail": 600,
+    "unit": "per piece",
+    "description": "Teat bistoury cutter for opening blocked teat canals.",
+    "image": "imgs/farmapics/23_TEAT_BISTOURY_CUTTER.png"
+  },
+  {
+    "id": 56,
+    "name": "Teat Bistoury Metal",
+    "category": "Milking & Udder Care",
+    "price_wholesale": 300,
+    "price_retail": 400,
+    "unit": "per piece",
+    "description": "Metal teat bistoury for surgical teat procedures.",
+    "image": "imgs/farmapics/52_TEAT_BISTOURY_METAL.png"
+  },
+  {
+    "id": 57,
+    "name": "Teat Bistoury",
+    "category": "Milking & Udder Care",
+    "price_wholesale": 120,
+    "price_retail": 170,
+    "unit": "per piece",
+    "description": "Standard teat bistoury for teat canal treatment.",
+    "image": "imgs/farmapics/53_TEAT_BISTOURY.png"
+  },
+  {
+    "id": 58,
+    "name": "Plastic Milk Preventer Large",
+    "category": "Milking & Udder Care",
+    "price_wholesale": 90,
+    "price_retail": 250,
+    "unit": "per piece",
+    "description": "Large plastic milk preventer to stop calves from suckling.",
+    "image": "imgs/farmapics/21_PLASTIC_MILK_PREVENTER_LARGE_PLASTIC.png"
+  },
+  {
+    "id": 59,
+    "name": "Plastic Milk Preventer Small",
+    "category": "Milking & Udder Care",
+    "price_wholesale": 80,
+    "price_retail": 200,
+    "unit": "per piece",
+    "description": "Small plastic milk preventer to stop calves from suckling.",
+    "image": "imgs/farmapics/26_PLASTIC_MILK_PREVENTER.png"
+  },
+  {
+    "id": 60,
+    "name": "Aluminium Milk Preventer",
+    "category": "Milking & Udder Care",
+    "price_wholesale": 250,
+    "price_retail": 500,
+    "unit": "per piece",
+    "description": "Durable aluminium milk preventer for calves.",
+    "image": "imgs/farmapics/27_ALUMINIUM_MILK_PREVENTER.png"
+  },
+  {
+    "id": 61,
+    "name": "Magnet for Cows",
+    "category": "Milking & Udder Care",
+    "price_wholesale": 300,
+    "price_retail": 400,
+    "unit": "per piece",
+    "description": "Cow magnet used to prevent hardware disease by attracting swallowed metal objects.",
+    "image": "imgs/farmapics/43_MAGNET_FOR_COWS.png"
+  },
+  {
+    "id": 62,
+    "name": "Hook Knife",
+    "category": "Surgical & Hoof Tools",
+    "price_wholesale": 450,
+    "price_retail": 650,
+    "unit": "per piece",
+    "description": "Hook knife for hoof trimming and surgical procedures.",
+    "image": "imgs/farmapics/14_HOOK_KNIFE.png"
+  },
+  {
+    "id": 63,
+    "name": "Heavy Duty Hoof Cutter",
+    "category": "Surgical & Hoof Tools",
+    "price_wholesale": 900,
+    "price_retail": 1500,
+    "unit": "per piece",
+    "description": "Heavy duty hoof cutter for trimming and maintaining livestock hooves.",
+    "image": "imgs/farmapics/24_HEAVY_DUTY_HOOF_CUTTER.png"
+  },
+  {
+    "id": 64,
+    "name": "Heavy Duty Cow Hoof Cutter",
+    "category": "Surgical & Hoof Tools",
+    "price_wholesale": 4000,
+    "price_retail": 5000,
+    "unit": "per piece",
+    "description": "Heavy duty hoof cutter specially designed for cows.",
+    "image": "imgs/farmapics/25_HEAVY_DUTY_COW_HOOF_CUTTER.png"
+  },
+  {
+    "id": 65,
+    "name": "Heavy Duty Hoof Cutter Premium",
+    "category": "Surgical & Hoof Tools",
+    "price_wholesale": 1200,
+    "price_retail": 1800,
+    "unit": "per piece",
+    "description": "Premium heavy duty hoof cutter for professional hoof care.",
+    "image": "imgs/farmapics/51_HEAVY_DUTY_HOOF_CUTTER_PREMIUM.png"
+  },
+  {
+    "id": 66,
+    "name": "Hoof Nipper",
+    "category": "Surgical & Hoof Tools",
+    "price_wholesale": 2900,
+    "price_retail": 4000,
+    "unit": "per piece",
+    "description": "Hoof nipper for cutting and shaping livestock hooves.",
+    "image": "imgs/farmapics/50_HOOF_NIPPER.png"
+  },
+  {
+    "id": 67,
+    "name": "Mouth Gouge",
+    "category": "Surgical & Hoof Tools",
+    "price_wholesale": 3500,
+    "price_retail": 4500,
+    "unit": "per piece",
+    "description": "Mouth gouge for dental and oral procedures in livestock.",
+    "image": "imgs/farmapics/54_MOUTH_GOUGE.png"
+  },
+  {
+    "id": 68,
+    "name": "Wire De-Horner",
+    "category": "Dehorning Tools",
+    "price_wholesale": 650,
+    "price_retail": 850,
+    "unit": "per piece",
+    "description": "Wire de-horner for removing horns from cattle and goats.",
+    "image": "imgs/farmapics/28_WIRE_DE_HORNER.png"
+  },
+  {
+    "id": 69,
+    "name": "Electric Dehorner",
+    "category": "Dehorning Tools",
+    "price_wholesale": 3000,
+    "price_retail": 3800,
+    "unit": "per piece",
+    "description": "Electric dehorner for quick and efficient dehorning of young livestock.",
+    "image": "imgs/farmapics/64_ELECTRI_DEHORNER.png"
+  },
+  {
+    "id": 70,
+    "name": "Spring Nose Holder Large",
+    "category": "Restraint Tools",
+    "price_wholesale": 750,
+    "price_retail": 1200,
+    "unit": "per piece",
+    "description": "Large spring nose holder for restraining cattle during treatment.",
+    "image": "imgs/farmapics/30_SPRING_NOSE_HOLDER.png"
+  },
+  {
+    "id": 71,
+    "name": "Spring Nose Holder Medium",
+    "category": "Restraint Tools",
+    "price_wholesale": 670,
+    "price_retail": 1100,
+    "unit": "per piece",
+    "description": "Medium spring nose holder for cattle restraint.",
+    "image": "imgs/farmapics/30_SPRING_NOSE_HOLDER.png"
+  },
+  {
+    "id": 72,
+    "name": "Spring Nose Holder Small",
+    "category": "Restraint Tools",
+    "price_wholesale": 600,
+    "price_retail": 1000,
+    "unit": "per piece",
+    "description": "Small spring nose holder for calf and small livestock restraint.",
+    "image": "imgs/farmapics/30_SPRING_NOSE_HOLDER.png"
+  },
+  {
+    "id": 73,
+    "name": "Brass Bull Nose Ring Small",
+    "category": "Restraint Tools",
+    "price_wholesale": 560,
+    "price_retail": 900,
+    "unit": "per piece",
+    "description": "Small brass bull nose ring for bull management.",
+    "image": "imgs/farmapics/47_BRASS_BULL_NOSE_RINGS.png"
+  },
+  {
+    "id": 74,
+    "name": "Brass Bull Nose Ring Medium",
+    "category": "Restraint Tools",
+    "price_wholesale": 580,
+    "price_retail": 1000,
+    "unit": "per piece",
+    "description": "Medium brass bull nose ring for bull management.",
+    "image": "imgs/farmapics/47_BRASS_BULL_NOSE_RINGS.png"
+  },
+  {
+    "id": 75,
+    "name": "Brass Bull Nose Ring Large",
+    "category": "Restraint Tools",
+    "price_wholesale": 600,
+    "price_retail": 1100,
+    "unit": "per piece",
+    "description": "Large brass bull nose ring for bull management.",
+    "image": "imgs/farmapics/47_BRASS_BULL_NOSE_RINGS.png"
+  },
+  {
+    "id": 76,
+    "name": "Steel Bull Nose Ring Small",
+    "category": "Restraint Tools",
+    "price_wholesale": 400,
+    "price_retail": 650,
+    "unit": "per piece",
+    "description": "Small steel bull nose ring for bull control.",
+    "image": "imgs/farmapics/48_STEEL_BULL_NOSE_RING.png"
+  },
+  {
+    "id": 77,
+    "name": "Steel Bull Nose Ring Medium",
+    "category": "Restraint Tools",
+    "price_wholesale": 430,
+    "price_retail": 700,
+    "unit": "per piece",
+    "description": "Medium steel bull nose ring for bull control.",
+    "image": "imgs/farmapics/48_STEEL_BULL_NOSE_RING.png"
+  },
+  {
+    "id": 78,
+    "name": "Steel Bull Nose Ring Large",
+    "category": "Restraint Tools",
+    "price_wholesale": 460,
+    "price_retail": 750,
+    "unit": "per piece",
+    "description": "Large steel bull nose ring for bull control.",
+    "image": "imgs/farmapics/48_STEEL_BULL_NOSE_RING.png"
+  },
+  {
+    "id": 79,
+    "name": "Bull Nose Holder",
+    "category": "Restraint Tools",
+    "price_wholesale": 3000,
+    "price_retail": 4000,
+    "unit": "per piece",
+    "description": "Bull nose holder for safely restraining bulls during veterinary procedures.",
+    "image": "imgs/farmapics/49_BULL_NOSE_HOLDER.png"
+  },
+  {
+    "id": 80,
+    "name": "Cow Adjustable Neck Collar",
+    "category": "Restraint Tools",
+    "price_wholesale": 200,
+    "price_retail": 350,
+    "unit": "per piece",
+    "description": "Adjustable neck collar for cows for identification and restraint.",
+    "image": "imgs/farmapics/60_COW_ADJUSTABLE_NECK_COLLAR.png"
+  },
+  {
+    "id": 81,
+    "name": "Goat Adjustable Neck Collar",
+    "category": "Restraint Tools",
+    "price_wholesale": 80,
+    "price_retail": 150,
+    "unit": "per piece",
+    "description": "Adjustable neck collar for goats for identification and restraint.",
+    "image": "imgs/farmapics/61_GOAT_ADJUSTABLE_NECK_COLLAR.png"
+  },
+  {
+    "id": 82,
+    "name": "Weight Measurement Tape",
+    "category": "Measurement & Marking",
+    "price_wholesale": 900,
+    "price_retail": 1300,
+    "unit": "per piece",
+    "description": "Livestock weight measurement tape for estimating animal body weight.",
+    "image": "imgs/farmapics/19_WEIGHT_MEASUREMENT_TAPE.png"
+  },
+  {
+    "id": 83,
+    "name": "Animal Crayons Colour",
+    "category": "Measurement & Marking",
+    "price_wholesale": 350,
+    "price_retail": 450,
+    "unit": "per piece",
+    "description": "Coloured crayons for marking and identifying livestock.",
+    "image": "imgs/farmapics/36_ANIMAL_CRAYONS_COLOUR.png"
+  },
+  {
+    "id": 84,
+    "name": "Zfoori Imported Trimmer",
+    "category": "Grooming Tools",
+    "price_wholesale": 3000,
+    "price_retail": 5000,
+    "unit": "per piece",
+    "description": "Imported Zfoori trimmer for grooming livestock coats.",
+    "image": "imgs/farmapics/55_ZFOORI_IMPORTED_TRIMMER.png"
+  },
+  {
+    "id": 85,
+    "name": "Manual Trimmer",
+    "category": "Grooming Tools",
+    "price_wholesale": 1800,
+    "price_retail": 2500,
+    "unit": "per piece",
+    "description": "Manual trimmer for grooming and clipping livestock.",
+    "image": "imgs/farmapics/63_MANNUAL_TRIMER.png"
+  },
+  {
+    "id": 86,
+    "name": "Plastic Floor Grating",
+    "category": "Farm Infrastructure",
+    "price_wholesale": 220,
+    "price_retail": 270,
+    "unit": "per piece",
+    "description": "Plastic floor grating for use in animal pens and stalls.",
+    "image": "imgs/farmapics/44_PLASTIC_FLOOR_GRATING.png"
+  },
+  {
+    "id": 87,
+    "name": "Plastic Goat Panel",
+    "category": "Farm Infrastructure",
+    "price_wholesale": 240,
+    "price_retail": 320,
+    "unit": "per piece",
+    "description": "Plastic panel used for constructing goat enclosures.",
+    "image": "imgs/farmapics/21_PLASTIC_MILK_PREVENTER_LARGE_PLASTIC_MILK_PREVENTER_SMALL.png"
+  }
+]
