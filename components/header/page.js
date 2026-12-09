@@ -19,7 +19,7 @@ const navLinks = [
 // If `href` is missing, it falls back to /shop?category=Name
 const shopCategories = [
   { name: "Famora", hint: "Applicators and tag pens", href: "/shop/farm-products" },
-  // { name: "Feeders", hint: "Feeders and drinkers", href: "/feeders" },
+  { name: "Birds and Animals", hint: "Birds and animals", href: "/shop/pets-products" },
 ];
 
 const categoryHref = (cat) =>

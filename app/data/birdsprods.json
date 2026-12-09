@@ -1,0 +1,932 @@
+[
+  {
+    "id": 1,
+    "name": "Grooming Gloves With Packing",
+    "category": "Grooming",
+    "price_wholesale": 315,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "Grooming glove for removing loose hair from cats and dogs, with packing.",
+    "image": "imgs/petpics/001.avif"
+  },
+  {
+    "id": 2,
+    "name": "Windmill Cat Toy",
+    "category": "Cat Toys",
+    "price_wholesale": 500,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "Windmill-style interactive toy for cats with suction base.",
+    "image": "imgs/petpics/002.avif"
+  },
+  {
+    "id": 3,
+    "name": "Electric Steaming Brush",
+    "category": "Grooming",
+    "price_wholesale": 250,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "Electric steaming brush for grooming cats.",
+    "image": "imgs/petpics/003.avif"
+  },
+  {
+    "id": 4,
+    "name": "Daily Dry Bath",
+    "category": "Shampoos & Sprays",
+    "price_wholesale": 625,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "Daily dry bath spray for cats.",
+    "image": "imgs/petpics/004.avif"
+  },
+  {
+    "id": 5,
+    "name": "Pet Neck Collar",
+    "category": "Collars & Harnesses",
+    "price_wholesale": 75,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "Pet neck collar with bell, sold in assorted colors.",
+    "image": "imgs/petpics/005.avif"
+  },
+  {
+    "id": 6,
+    "name": "Imported Litter Tray With Cover",
+    "category": "Litter",
+    "price_wholesale": 1000,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "Imported cat litter tray with cover and scoop.",
+    "image": "imgs/petpics/006.avif"
+  },
+  {
+    "id": 7,
+    "name": "Imported Neck Collars",
+    "category": "Collars & Harnesses",
+    "price_wholesale": 125,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "Imported colorful neck collars with bells for pets.",
+    "image": "imgs/petpics/007.avif"
+  },
+  {
+    "id": 8,
+    "name": "Wimow Creamy Cat Treat 5 Pcs Pack",
+    "category": "Treats & Food",
+    "price_wholesale": 205,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "Creamy cat treat, pack of 5 pieces.",
+    "image": "imgs/petpics/008.avif"
+  },
+  {
+    "id": 9,
+    "name": "Rabbit Drinker 125ml",
+    "category": "Drinkers",
+    "price_wholesale": 250,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "125ml hanging drinker for rabbits and small pets.",
+    "image": "imgs/petpics/009.avif"
+  },
+  {
+    "id": 10,
+    "name": "Rabbit Drinker 250ml",
+    "category": "Drinkers",
+    "price_wholesale": 350,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "250ml hanging drinker for rabbits and small pets.",
+    "image": "imgs/petpics/009.avif"
+  },
+  {
+    "id": 11,
+    "name": "Rabbit Drinker 500ml",
+    "category": "Drinkers",
+    "price_wholesale": 600,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "500ml hanging drinker for rabbits and small pets.",
+    "image": "imgs/petpics/009.avif"
+  },
+  {
+    "id": 12,
+    "name": "Cat Large Toy Balls",
+    "category": "Cat Toys",
+    "price_wholesale": 50,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "Large toy balls for cats.",
+    "image": "imgs/petpics/010.avif"
+  },
+  {
+    "id": 13,
+    "name": "Imported Board Scratch Pad",
+    "category": "Scratchers",
+    "price_wholesale": 275,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "Imported cardboard scratch pad for cats.",
+    "image": "imgs/petpics/011.avif"
+  },
+  {
+    "id": 14,
+    "name": "Bone Shape Treat Toy",
+    "category": "Pet Toys",
+    "price_wholesale": 375,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "Bone-shaped treat dispensing toy for pets.",
+    "image": "imgs/petpics/012.avif"
+  },
+  {
+    "id": 15,
+    "name": "Cat Water Dispenser",
+    "category": "Bowls & Feeders",
+    "price_wholesale": 315,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "Cat bowl with water dispenser.",
+    "image": "imgs/petpics/013.avif"
+  },
+  {
+    "id": 16,
+    "name": "Imported Cat Harness",
+    "category": "Collars & Harnesses",
+    "price_wholesale": 175,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "Imported harness set for cats.",
+    "image": "imgs/petpics/014.avif"
+  },
+  {
+    "id": 17,
+    "name": "Chest Harness Medium",
+    "category": "Collars & Harnesses",
+    "price_wholesale": 500,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "Medium chest harness with leash for pets.",
+    "image": "imgs/petpics/015.avif"
+  },
+  {
+    "id": 18,
+    "name": "Chest Harness Large",
+    "category": "Collars & Harnesses",
+    "price_wholesale": 625,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "Large chest harness with leash for pets.",
+    "image": "imgs/petpics/015.avif"
+  },
+  {
+    "id": 19,
+    "name": "Pet Peer Daily Shampoo",
+    "category": "Shampoos & Sprays",
+    "price_wholesale": 600,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "Daily shampoo for cats, lemon fresh and lavender dream variants.",
+    "image": "imgs/petpics/016.avif"
+  },
+  {
+    "id": 20,
+    "name": "Pet Lint Roller",
+    "category": "Accessories",
+    "price_wholesale": 275,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "Lint roller for removing pet hair from clothes and furniture.",
+    "image": "imgs/petpics/020.avif"
+  },
+  {
+    "id": 21,
+    "name": "Pet Necklace",
+    "category": "Collars & Harnesses",
+    "price_wholesale": 275,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "Decorative beaded necklace for pets.",
+    "image": "imgs/petpics/021.avif"
+  },
+  {
+    "id": 22,
+    "name": "Caniverm Forte Tablets",
+    "category": "Health & Care",
+    "price_wholesale": null,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "Caniverm Forte deworming tablets for dogs and cats.",
+    "image": "imgs/petpics/022.avif"
+  },
+  {
+    "id": 23,
+    "name": "Steel Pet Bowl 16cm",
+    "category": "Bowls & Feeders",
+    "price_wholesale": 345,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "16cm colored stainless steel pet bowl.",
+    "image": "imgs/petpics/023.avif"
+  },
+  {
+    "id": 24,
+    "name": "Steel Pet Bowl 18cm",
+    "category": "Bowls & Feeders",
+    "price_wholesale": 390,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "18cm colored stainless steel pet bowl.",
+    "image": "imgs/petpics/023.avif"
+  },
+  {
+    "id": 25,
+    "name": "Steel Pet Bowl 22cm",
+    "category": "Bowls & Feeders",
+    "price_wholesale": 530,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "22cm colored stainless steel pet bowl.",
+    "image": "imgs/petpics/023.avif"
+  },
+  {
+    "id": 26,
+    "name": "Steel Pet Bowl 26cm",
+    "category": "Bowls & Feeders",
+    "price_wholesale": 660,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "26cm colored stainless steel pet bowl.",
+    "image": "imgs/petpics/023.avif"
+  },
+  {
+    "id": 27,
+    "name": "Elizabethan Collar (E-Collar) Medium",
+    "category": "Health & Care",
+    "price_wholesale": 250,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "Medium Elizabethan collar for dogs and cats.",
+    "image": "imgs/petpics/27_ELIZABETHAN_COLLAR_E_COLLAR_MEDIUM.png"
+  },
+  {
+    "id": 28,
+    "name": "Elizabethan Collar (E-Collar) Large",
+    "category": "Health & Care",
+    "price_wholesale": 275,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "Large Elizabethan collar for dogs and cats.",
+    "image": "imgs/petpics/28_ELIZABETHAN_COLLAR_E_COLLAR_LARGE.png"
+  },
+  {
+    "id": 29,
+    "name": "Premium Pet House CM Bed",
+    "category": "Beds & Houses",
+    "price_wholesale": 1300,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "Premium soft pet house bed.",
+    "image": "imgs/petpics/29_PREMIUM_PET_HOUSE_CM_BED.png"
+  },
+  {
+    "id": 30,
+    "name": "Cat Toy Stick",
+    "category": "Cat Toys",
+    "price_wholesale": 190,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "Teaser stick toy with feathers for cats.",
+    "image": "imgs/petpics/30_CAT_TOY_STICK.png"
+  },
+  {
+    "id": 31,
+    "name": "Tower Track Toy",
+    "category": "Cat Toys",
+    "price_wholesale": 875,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "Multi-level tower track toy with balls for cats.",
+    "image": "imgs/petpics/31_TOWER_TRACK_TOY.png"
+  },
+  {
+    "id": 32,
+    "name": "Silicone Massage Brush",
+    "category": "Grooming",
+    "price_wholesale": 190,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "Silicone massage and bath brush for pets.",
+    "image": "imgs/petpics/32_SILICONE_MASSAGE_BRUSH.png"
+  },
+  {
+    "id": 33,
+    "name": "Pawfect Cat Food",
+    "category": "Treats & Food",
+    "price_wholesale": null,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "Pawfect dry cat food.",
+    "image": "imgs/petpics/33_PAWFECT_CAT_FOOD.png"
+  },
+  {
+    "id": 34,
+    "name": "Pawfect Chicken Chunks Jelly",
+    "category": "Treats & Food",
+    "price_wholesale": null,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "Pawfect wet cat food, chicken chunks in jelly.",
+    "image": "imgs/petpics/34_PAWFECT_CHICKEN_CHUNKS_JELLY.png"
+  },
+  {
+    "id": 35,
+    "name": "Litter Scoop Medium",
+    "category": "Litter",
+    "price_wholesale": 60,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "Medium litter scoop.",
+    "image": "imgs/petpics/35_LITTER_SCOOP_MEDIUM.png"
+  },
+  {
+    "id": 36,
+    "name": "Round Cat Bowl Small",
+    "category": "Bowls & Feeders",
+    "price_wholesale": 150,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "Small round cat bowl.",
+    "image": "imgs/petpics/36_ROUND_CAT_BOWL_SMALL.png"
+  },
+  {
+    "id": 37,
+    "name": "Round Cat Bowl Medium",
+    "category": "Bowls & Feeders",
+    "price_wholesale": 165,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "Medium round cat bowl.",
+    "image": "imgs/petpics/37_ROUND_CAT_BOWL_MEDIUM.png"
+  },
+  {
+    "id": 38,
+    "name": "Round Cat Bowl Large",
+    "category": "Bowls & Feeders",
+    "price_wholesale": 200,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "Large round cat bowl.",
+    "image": "imgs/petpics/38_ROUND_CAT_BOWL_LARGE.png"
+  },
+  {
+    "id": 39,
+    "name": "Lint Remover Rabbit Shape",
+    "category": "Accessories",
+    "price_wholesale": 470,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "Rabbit-shaped lint remover for pet hair.",
+    "image": "imgs/petpics/39_LINT_REMOVER_RABBIT_SHAPE.png"
+  },
+  {
+    "id": 40,
+    "name": "Dome Shape Cat House",
+    "category": "Beds & Houses",
+    "price_wholesale": 2000,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "Dome-shaped cat house.",
+    "image": "imgs/petpics/40_DOME_SHAPE_CAT_HOUSE.png"
+  },
+  {
+    "id": 41,
+    "name": "Mouse Spring Scratcher For Pets",
+    "category": "Scratchers",
+    "price_wholesale": 475,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "Scratcher with spring mouse toy for pets.",
+    "image": "imgs/petpics/41_MOUSE_SPRING_SCRATCHER_FOR_PETS.png"
+  },
+  {
+    "id": 42,
+    "name": "Litter Scoop Large",
+    "category": "Litter",
+    "price_wholesale": 95,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "Large litter scoop.",
+    "image": "imgs/petpics/42_LITTER_SCOOP_LARGE.png"
+  },
+  {
+    "id": 43,
+    "name": "Single Face Cat Bowl",
+    "category": "Bowls & Feeders",
+    "price_wholesale": 90,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "Single cat-face shaped bowl.",
+    "image": "imgs/petpics/43_SINGLE_FACE_CAT_BOWL.png"
+  },
+  {
+    "id": 44,
+    "name": "Dental Care For Cats",
+    "category": "Health & Care",
+    "price_wholesale": 550,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "Dental care spray for cats.",
+    "image": "imgs/petpics/44_DENTAL_CARE_FOR_CATS.png"
+  },
+  {
+    "id": 45,
+    "name": "Pet Foldable Cage",
+    "category": "Cages & Carriers",
+    "price_wholesale": 3500,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "Foldable metal cage for pets.",
+    "image": "imgs/petpics/45_PET_FOLDABLE_CAGE.png"
+  },
+  {
+    "id": 46,
+    "name": "Luxury Perfumed Cat Shampoo",
+    "category": "Shampoos & Sprays",
+    "price_wholesale": 650,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "Luxury perfumed shampoo for cats.",
+    "image": "imgs/petpics/46_LUXURY_PERFUMED_CAT_SHAMPOO.png"
+  },
+  {
+    "id": 47,
+    "name": "Cat Toy Scratchers",
+    "category": "Cat Toys",
+    "price_wholesale": 150,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "Set of sisal scratcher toys with feathers for cats.",
+    "image": "imgs/petpics/47_CAT_TOY_SCRATCHERS.png"
+  },
+  {
+    "id": 48,
+    "name": "Jet Box For Pets",
+    "category": "Cages & Carriers",
+    "price_wholesale": 1625,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "Plastic travel carrier box for pets.",
+    "image": "imgs/petpics/48_JET_BOX_FOR_PETS.png"
+  },
+  {
+    "id": 49,
+    "name": "Pure Leather Neck Belt S",
+    "category": "Collars & Harnesses",
+    "price_wholesale": 250,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "Small pure leather neck belt for dogs.",
+    "image": "imgs/petpics/49_PURE_LEATHER_NECK_BELT_S.png"
+  },
+  {
+    "id": 50,
+    "name": "Pure Leather Neck Belt M",
+    "category": "Collars & Harnesses",
+    "price_wholesale": 315,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "Medium pure leather neck belt for dogs.",
+    "image": "imgs/petpics/50_PURE_LEATHER_NECK_BELT_M.png"
+  },
+  {
+    "id": 51,
+    "name": "Pure Leather Neck Belt L",
+    "category": "Collars & Harnesses",
+    "price_wholesale": 375,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "Large pure leather neck belt for dogs.",
+    "image": "imgs/petpics/51_PURE_LEATHER_NECK_BELT_L.png"
+  },
+  {
+    "id": 52,
+    "name": "Pure Leather Neck Belt XL",
+    "category": "Collars & Harnesses",
+    "price_wholesale": 440,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "Extra large pure leather neck belt for dogs.",
+    "image": "imgs/petpics/52_PURE_LEATHER_NECK_BELT_XL.png"
+  },
+  {
+    "id": 53,
+    "name": "Pure Leather Neck Belt XXL",
+    "category": "Collars & Harnesses",
+    "price_wholesale": 560,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "Double extra large pure leather neck belt for dogs.",
+    "image": "imgs/petpics/53_PURE_LEATHER_NECK_BELT_XXL.png"
+  },
+  {
+    "id": 54,
+    "name": "Pet Feeder With Scale",
+    "category": "Health & Care",
+    "price_wholesale": 75,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "Feeding bottle with measuring scale for puppies and kittens.",
+    "image": "imgs/petpics/54_PET_FEEDER_WITH_SCALE.png"
+  },
+  {
+    "id": 55,
+    "name": "Pawfect Adult",
+    "category": "Treats & Food",
+    "price_wholesale": null,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "Pawfect adult dry cat food.",
+    "image": "imgs/petpics/55_PAWFECT_ADULT.png"
+  },
+  {
+    "id": 56,
+    "name": "Pet Bowl Two Portion",
+    "category": "Bowls & Feeders",
+    "price_wholesale": 190,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "Double bowl for food and water.",
+    "image": "imgs/petpics/56_PET_BOWL_TWO_PORTION.png"
+  },
+  {
+    "id": 57,
+    "name": "Small Little Scoop",
+    "category": "Litter",
+    "price_wholesale": 60,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "Small litter scoop.",
+    "image": "imgs/petpics/57_SMALL_LITTLE_SCOOP.png"
+  },
+  {
+    "id": 58,
+    "name": "Pawcomfort Imported Portion",
+    "category": "Litter",
+    "price_wholesale": 200,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "Imported litter scoop.",
+    "image": "imgs/petpics/58_PAWCOMFORT_IMPORTED_PORTION.png"
+  },
+  {
+    "id": 59,
+    "name": "Luxury Perfumed Dog Shampoo",
+    "category": "Shampoos & Sprays",
+    "price_wholesale": 650,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "Luxury perfumed shampoo for dogs.",
+    "image": "imgs/petpics/59_LUXURY_PERFUMED_DOG_SHAMPOO.png"
+  },
+  {
+    "id": 60,
+    "name": "3 Tone Whistle (Black)",
+    "category": "Accessories",
+    "price_wholesale": 500,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "Black three-tone metal whistle for dog training.",
+    "image": "imgs/petpics/60_3_TONE_WHISTLE_BLACK.png"
+  },
+  {
+    "id": 61,
+    "name": "Bath Tub",
+    "category": "Grooming",
+    "price_wholesale": 1500,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "Bath tub for bathing pets.",
+    "image": "imgs/petpics/61_BATH_TUB.png"
+  },
+  {
+    "id": 62,
+    "name": "Biskies Goody Jar",
+    "category": "Treats & Food",
+    "price_wholesale": 750,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "Jar of Biskies Goody dog treats.",
+    "image": "imgs/petpics/62_BISKIES_GOODY_JAR.png"
+  },
+  {
+    "id": 63,
+    "name": "Large Pet Double House",
+    "category": "Beds & Houses",
+    "price_wholesale": 1375,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "Large double-roof pet house.",
+    "image": "imgs/petpics/63_LARGE_PET_DOUBLE_HOUSE.png"
+  },
+  {
+    "id": 64,
+    "name": "Small Little Tray Z",
+    "category": "Litter",
+    "price_wholesale": 560,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "Small litter tray.",
+    "image": "imgs/petpics/64_SMALL_LITTLE_TRAY_Z.png"
+  },
+  {
+    "id": 65,
+    "name": "Paw Shape Pet Grooming Hand Brush For Cat & Dogs",
+    "category": "Grooming",
+    "price_wholesale": 220,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "Paw-shaped hand grooming brush for cats and dogs.",
+    "image": "imgs/petpics/65_PAW_SHAPE_PET_GROOMING_HAND_BRUSH_FOR_CAT_DOGS.png"
+  },
+  {
+    "id": 66,
+    "name": "Cute Plush Hamster Cat Toy",
+    "category": "Cat Toys",
+    "price_wholesale": 160,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "Plush hamster toy for cats.",
+    "image": "imgs/petpics/66_CUTE_PLUSH_HAMSTER_CAT_TOY.png"
+  },
+  {
+    "id": 67,
+    "name": "Sunflower Pet Bed",
+    "category": "Beds & Houses",
+    "price_wholesale": 1900,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "Sunflower-shaped plush pet bed.",
+    "image": "imgs/petpics/67_SUNFLOWER_PET_BED.png"
+  },
+  {
+    "id": 68,
+    "name": "Round Bowl Shaped Cardboard Cat Scratcher Bed",
+    "category": "Scratchers",
+    "price_wholesale": 375,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "Round bowl-shaped cardboard scratcher and bed for cats.",
+    "image": "imgs/petpics/68_ROUND_BOWL_SHAPED_CARDBOARD_CAT_SCRATCHER_BED.png"
+  },
+  {
+    "id": 69,
+    "name": "Reusable Pet Hair Lint Remove Brush",
+    "category": "Accessories",
+    "price_wholesale": 125,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "Reusable brush for removing pet hair and lint.",
+    "image": "imgs/petpics/69_REUSABLE_PET_HAIR_LINT_REMOVE_BRUSH.png"
+  },
+  {
+    "id": 70,
+    "name": "Astronaut Pet Travel Backpack",
+    "category": "Cages & Carriers",
+    "price_wholesale": 1760,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "Astronaut-style transparent travel backpack for pets.",
+    "image": "imgs/petpics/70_ASTRONAUT_PET_TRAVEL_BACKPACK.png"
+  },
+  {
+    "id": 71,
+    "name": "Cute Plush Bear Cat Harness & Leash Set",
+    "category": "Collars & Harnesses",
+    "price_wholesale": 440,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "Plush bear-style harness and leash set for cats.",
+    "image": "imgs/petpics/71_CUTE_PLUSH_BEAR_CAT_HARNESS_LEASH_SET.png"
+  },
+  {
+    "id": 72,
+    "name": "3 In 1 Electric Steamy Pet Grooming Brush With Handle",
+    "category": "Grooming",
+    "price_wholesale": 280,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "3-in-1 electric steamy grooming brush with handle.",
+    "image": "imgs/petpics/72_3_IN_1_ELECTRIC_STEAMY_PET_GROOMING_BRUSH_WITH_HANDLE.png"
+  },
+  {
+    "id": 73,
+    "name": "Frog Shape Cat Bed",
+    "category": "Beds & Houses",
+    "price_wholesale": 3000,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "Frog-shaped plush cat bed.",
+    "image": "imgs/petpics/73_FROG_SHAPE_CAT_BED.png"
+  },
+  {
+    "id": 74,
+    "name": "Non Slip Stainless Steel Pet Bowl 16cm",
+    "category": "Bowls & Feeders",
+    "price_wholesale": 175,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "16cm non-slip stainless steel pet bowl.",
+    "image": "imgs/petpics/74_NON_SLIP_STAINLESS_STEEL_PET_BOWL_16CM.png"
+  },
+  {
+    "id": 75,
+    "name": "Non Slip Stainless Steel Pet Bowl 18cm",
+    "category": "Bowls & Feeders",
+    "price_wholesale": 215,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "18cm non-slip stainless steel pet bowl.",
+    "image": "imgs/petpics/75_NON_SLIP_STAINLESS_STEEL_PET_BOWL_18CM.png"
+  },
+  {
+    "id": 76,
+    "name": "Non Slip Stainless Steel Pet Bowl 22cm",
+    "category": "Bowls & Feeders",
+    "price_wholesale": 295,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "22cm non-slip stainless steel pet bowl.",
+    "image": "imgs/petpics/76_NON_SLIP_STAINLESS_STEEL_PET_BOWL_22CM.png"
+  },
+  {
+    "id": 77,
+    "name": "Portable Foldable Kennel Playpen Medium",
+    "category": "Cages & Carriers",
+    "price_wholesale": 2750,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "Medium portable foldable kennel playpen.",
+    "image": "imgs/petpics/77_PORTABLE_FOLDABLE_KENNEL_PLAYPEN_MEDIUM.png"
+  },
+  {
+    "id": 78,
+    "name": "Portable Foldable Kennel Playpen Large",
+    "category": "Cages & Carriers",
+    "price_wholesale": 3150,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "Large portable foldable kennel playpen.",
+    "image": "imgs/petpics/78_PORTABLE_FOLDABLE_KENNEL_PLAYPEN_LARGE.png"
+  },
+  {
+    "id": 79,
+    "name": "Wrist Grooming Brush Adjustable",
+    "category": "Grooming",
+    "price_wholesale": 190,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "Adjustable wrist grooming brush for pets.",
+    "image": "imgs/petpics/79_WRIST_GROOMING_BRUSH_ADJUSTABLE.png"
+  },
+  {
+    "id": 80,
+    "name": "Pet Chain",
+    "category": "Collars & Harnesses",
+    "price_wholesale": 150,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "Metal chain collar for pets.",
+    "image": "imgs/petpics/80_PET_CHAIN.png"
+  },
+  {
+    "id": 81,
+    "name": "Rake Comb",
+    "category": "Grooming",
+    "price_wholesale": 125,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "Rake comb for grooming pets.",
+    "image": "imgs/petpics/81_RAKE_COMB.png"
+  },
+  {
+    "id": 82,
+    "name": "Imported Litter Tray With Cover (Blue)",
+    "category": "Litter",
+    "price_wholesale": 1125,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "Imported litter tray with cover and scoop.",
+    "image": "imgs/petpics/82_IMPORTED_LITTER_TRAY_WITH_COVER_BLUE.png"
+  },
+  {
+    "id": 83,
+    "name": "Dental Care Dog",
+    "category": "Health & Care",
+    "price_wholesale": 550,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "Dental care spray for dogs.",
+    "image": "imgs/petpics/83_DENTAL_CARE_DOG.png"
+  },
+  {
+    "id": 84,
+    "name": "Cat Litter Tray Small",
+    "category": "Litter",
+    "price_wholesale": 750,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "Small cat litter tray.",
+    "image": "imgs/petpics/84_CAT_LITTER_TRAY_SMALL.png"
+  },
+  {
+    "id": 85,
+    "name": "Flea N Tick Cat N Dog Shampoo",
+    "category": "Shampoos & Sprays",
+    "price_wholesale": 700,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "Flea and tick shampoo with conditioner for cats and dogs.",
+    "image": "imgs/petpics/85_FLEA_N_TICK_CAT_N_DOG_SHAMPOO.png"
+  },
+  {
+    "id": 86,
+    "name": "Freshy Cat Fragrance Perfume",
+    "category": "Shampoos & Sprays",
+    "price_wholesale": 500,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "Freshy fragrance shampoo for cats and dogs.",
+    "image": "imgs/petpics/86_FRESHY_CAT_FRAGRANCE_PERFUME.png"
+  },
+  {
+    "id": 87,
+    "name": "Luxury Perfumed Cat Shampoo (500)",
+    "category": "Shampoos & Sprays",
+    "price_wholesale": 500,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "Luxury perfumed shampoo for cats.",
+    "image": "imgs/petpics/87_LUXURY_PERFUMED_CAT_SHAMPOO_500.png"
+  },
+  {
+    "id": 88,
+    "name": "K9 Harness",
+    "category": "Collars & Harnesses",
+    "price_wholesale": 750,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "K9 style adjustable dog harness.",
+    "image": "imgs/petpics/88_K9_HARNESS.png"
+  },
+  {
+    "id": 89,
+    "name": "Plastic Floor",
+    "category": "Accessories",
+    "price_wholesale": null,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "Plastic grid flooring for cages and kennels.",
+    "image": "imgs/petpics/89_PLASTIC_FLOOR.png"
+  },
+  {
+    "id": 90,
+    "name": "Imp Pet Thermometer",
+    "category": "Health & Care",
+    "price_wholesale": null,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "Imported digital thermometer for pets.",
+    "image": "imgs/petpics/90_IMP_PET_THERMOMETER.png"
+  },
+  {
+    "id": 91,
+    "name": "Imp Pet Electric Trimmer",
+    "category": "Grooming",
+    "price_wholesale": 3200,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "Imported electric pet hair trimmer with carry case and combs.",
+    "image": "imgs/petpics/91_IMP_PET_ELECTRIC_TRIMMER.png"
+  },
+  {
+    "id": 92,
+    "name": "Vocal 3 Pc Mouse Toy",
+    "category": "Cat Toys",
+    "price_wholesale": 275,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "Set of 3 vocal mouse toys for cats.",
+    "image": "imgs/petpics/92_VOCAL_3_PC_MOUSE_TOY.png"
+  },
+  {
+    "id": 93,
+    "name": "XXXL Litter Tray",
+    "category": "Litter",
+    "price_wholesale": 1500,
+    "price_retail": null,
+    "unit": "per piece",
+    "description": "Extra large litter tray.",
+    "image": "imgs/petpics/93_XXXL_LITTER_TRAY.png"
+  }
+]
