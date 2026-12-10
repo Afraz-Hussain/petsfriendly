@@ -897,7 +897,7 @@
     "price_retail": null,
     "unit": "per piece",
     "description": "Imported digital thermometer for pets.",
-    "image": "imgs/petpics/90_IMP_PET_THERMOMETER.png"
+    "image": "imgs/petpics/0053.avif"
   },
   {
     "id": 91,
@@ -907,7 +907,7 @@
     "price_retail": null,
     "unit": "per piece",
     "description": "Imported electric pet hair trimmer with carry case and combs.",
-    "image": "imgs/petpics/91_IMP_PET_ELECTRIC_TRIMMER.png"
+    "image": "imgs/petpics/0051.avif"
   },
   {
     "id": 92,
@@ -917,7 +917,7 @@
     "price_retail": null,
     "unit": "per piece",
     "description": "Set of 3 vocal mouse toys for cats.",
-    "image": "imgs/petpics/92_VOCAL_3_PC_MOUSE_TOY.png"
+    "image": "imgs/petpics/0050.avif"
   },
   {
     "id": 93,
@@ -927,6 +927,6 @@
     "price_retail": null,
     "unit": "per piece",
     "description": "Extra large litter tray.",
-    "image": "imgs/petpics/93_XXXL_LITTER_TRAY.png"
+    "image": "imgs/petpics/0052.avif"
   }
 ]
