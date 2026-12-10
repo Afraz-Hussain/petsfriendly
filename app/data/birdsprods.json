@@ -537,7 +537,7 @@
     "price_retail": null,
     "unit": "per piece",
     "description": "Feeding bottle with measuring scale for puppies and kittens.",
-    "image": "imgs/petpics/54_PET_FEEDER_WITH_SCALE.png"
+    "image": "imgs/petpics/0058.avif"
   },
   {
     "id": 55,
@@ -747,18 +747,9 @@
     "price_retail": null,
     "unit": "per piece",
     "description": "18cm non-slip stainless steel pet bowl.",
-    "image": "imgs/petpics/75_NON_SLIP_STAINLESS_STEEL_PET_BOWL_18CM.png"
+    "image": "imgs/petpics/0057.avif"
   },
-  {
-    "id": 76,
-    "name": "Non Slip Stainless Steel Pet Bowl 22cm",
-    "category": "Bowls & Feeders",
-    "price_wholesale": 295,
-    "price_retail": null,
-    "unit": "per piece",
-    "description": "22cm non-slip stainless steel pet bowl.",
-    "image": "imgs/petpics/76_NON_SLIP_STAINLESS_STEEL_PET_BOWL_22CM.png"
-  },
+  
   {
     "id": 77,
     "name": "Portable Foldable Kennel Playpen Medium",
@@ -767,7 +758,7 @@
     "price_retail": null,
     "unit": "per piece",
     "description": "Medium portable foldable kennel playpen.",
-    "image": "imgs/petpics/77_PORTABLE_FOLDABLE_KENNEL_PLAYPEN_MEDIUM.png"
+    "image": "imgs/petpics/0056.avif"
   },
   {
     "id": 78,
