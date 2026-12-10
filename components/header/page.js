@@ -11,7 +11,7 @@ const navLinks = [
   { name: "Home", href: "/" },
   { name: "About Us", href: "/about" },
   { name: "Shop", href: "/shop", mega: true },
-  { name: "Eggs & Chicks", href: "/eggs" },
+  { name: "Boarding", href: "/boarding" },
   { name: "Booking", href: "/booking" },
 ];
 
@@ -20,6 +20,7 @@ const navLinks = [
 const shopCategories = [
   { name: "Famora", hint: "Applicators and tag pens", href: "/shop/farm-products" },
   { name: "Birds and Animals", hint: "Birds and animals", href: "/shop/pets-products" },
+  { name: "Eggs & Chicks", hint: "Eggs and chicks", href: "/eggs" },
 ];
 
 const categoryHref = (cat) =>
