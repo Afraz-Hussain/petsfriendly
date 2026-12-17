@@ -2,9 +2,10 @@
 
 import Image from "next/image";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { useCallback, useEffect, useRef, useState } from "react";
 
-const WHATSAPP_NUMBER = "923001234567"; // Replace with your WhatsApp number
+const WHATSAPP_NUMBER = "923014288772"; // country code + number, no + or spaces
 
 // Main nav links (Shop opens a mega menu)
 const navLinks = [
@@ -12,16 +13,40 @@ const navLinks = [
   { name: "About Us", href: "/about" },
   { name: "Shop", href: "/shop", mega: true },
   { name: "Boarding", href: "/boarding" },
-   { name: "Our Packages", href: "/packages" },
+  { name: "Our Packages", href: "/packages" },
   { name: "Booking", href: "/booking" },
 ];
 
 // Shop categories. Give each one its own page with `href`.
 // If `href` is missing, it falls back to /shop?category=Name
+// image    : the photo behind the category, from public/imgs or a full URL
+// position : which part of the photo to keep in view ("left/right% top/bottom%")
+// lift     : true moves the photo up, when the animals sit low and hide behind the name
 const shopCategories = [
-  { name: "Famora", hint: "Applicators and tag pens", href: "/shop/farm-products" },
-  { name: "Birds and Animals", hint: "Birds and animals", href: "/shop/pets-products" },
-  { name: "Eggs & Chicks", hint: "Eggs and chicks", href: "/eggs" },
+  {
+    name: "Famora",
+    hint: "Applicators and tag pens",
+    href: "/shop/farm-products",
+    image:
+      "https://images.pexels.com/photos/20501941/pexels-photo-20501941.jpeg?auto=compress&cs=tinysrgb&w=900",
+    position: "50% 20%",
+  },
+  {
+    name: "Birds and Animals",
+    hint: "Birds and animals",
+    href: "/shop/pets-products",
+    image: "/imgs/banner01.avif",
+    position: "53% 70%",
+    lift: true,
+  },
+  {
+    name: "Eggs & Chicks",
+    hint: "Eggs and chicks",
+    href: "/eggs",
+    image:
+      "https://images.unsplash.com/photo-1546272989-40c92939c6c2?auto=format&fit=crop&w=900&q=80",
+    position: "50% 55%",
+  },
 ];
 
 const categoryHref = (cat) =>
@@ -31,8 +56,12 @@ export default function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const [shopOpen, setShopOpen] = useState(false); // desktop mega menu
-  const [mobileShopOpen, setMobileShopOpen] = useState(false); // mobile accordion
+  const [mobileShopOpen, setMobileShopOpen] = useState(true); // mobile accordion, open so the photos show
+  const [loadPhotos, setLoadPhotos] = useState(false); // photos load on first use, not on page load
   const closeTimer = useRef(null);
+  const pathname = usePathname();
+  const isActive = (href) =>
+    href === "/" ? pathname === "/" : pathname === href || pathname?.startsWith(`${href}/`);
 
   const whatsappLink = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
     "Hello PetsFriendly! I would like to know more about your products."
@@ -40,6 +69,7 @@ export default function Header() {
 
   const openMega = useCallback(() => {
     clearTimeout(closeTimer.current);
+    setLoadPhotos(true);
     setShopOpen(true);
   }, []);
 
@@ -81,13 +111,13 @@ export default function Header() {
   const closeAll = () => {
     setShopOpen(false);
     setMenuOpen(false);
-    setMobileShopOpen(false);
   };
 
   return (
     <>
       {/* Main Header */}
       <header
+        onMouseEnter={() => setLoadPhotos(true)}
         className={`sticky top-0 z-50 w-full transition-all duration-300 ${
           scrolled
             ? "bg-white/95 backdrop-blur-xl shadow-[0_3px_20px_rgba(3,60,114,0.08)]"
@@ -115,13 +145,13 @@ export default function Header() {
             {/* Desktop Navigation */}
             <nav
               aria-label="Main navigation"
-              className="hidden md:flex items-center gap-1"
+              className="hidden lg:flex h-full items-center gap-0.5 xl:gap-1"
             >
               {navLinks.map((link) =>
                 link.mega ? (
                   <div
                     key={link.name}
-                    className="relative"
+                    className="relative flex h-full items-center"
                     onMouseEnter={openMega}
                     onMouseLeave={() => closeMega()}
                   >
@@ -132,31 +162,37 @@ export default function Header() {
                       aria-controls="shop-mega-menu"
                       onClick={() => setShopOpen(false)}
                       onFocus={openMega}
-                      className={`relative inline-flex items-center gap-1.5 px-3.5 py-2.5 text-[14px] font-semibold rounded-full transition-all duration-300 ${
-                        shopOpen
-                          ? "text-[#E28220] bg-[#FFF5E9]"
-                          : "text-[#334155] hover:text-[#E28220] hover:bg-[#FFF5E9]"
+                      className={`relative inline-flex items-center gap-1.5 px-3.5 py-2.5 text-[14px] font-semibold rounded-full transition-colors duration-300 ${
+                        shopOpen || isActive(link.href)
+                          ? "text-[#033C72]"
+                          : "text-[#334155] hover:text-[#033C72]"
                       }`}
                     >
                       {link.name}
                       <ChevronIcon open={shopOpen} />
+                      <Swoosh show={shopOpen || isActive(link.href)} />
                     </Link>
                   </div>
                 ) : (
                   <Link
                     key={link.name}
                     href={link.href}
-                    className="relative px-3.5 py-2.5 text-[14px] font-semibold text-[#334155] rounded-full hover:text-[#E28220] hover:bg-[#FFF5E9] transition-all duration-300 group"
+                    aria-current={isActive(link.href) ? "page" : undefined}
+                    className={`relative px-3.5 py-2.5 text-[14px] font-semibold rounded-full transition-colors duration-300 group ${
+                      isActive(link.href)
+                        ? "text-[#033C72]"
+                        : "text-[#334155] hover:text-[#033C72]"
+                    }`}
                   >
                     {link.name}
-                    <span className="absolute bottom-1 left-4 right-4 h-[2px] bg-[#E28220] scale-x-0 group-hover:scale-x-100 transition-transform duration-300 rounded-full" />
+                    <Swoosh show={isActive(link.href)} />
                   </Link>
                 )
               )}
             </nav>
 
             {/* Desktop Actions */}
-            <div className="hidden md:flex items-center gap-3">
+            <div className="hidden lg:flex items-center gap-3">
               {/* WhatsApp Icon */}
               <Link
                 href={whatsappLink}
@@ -171,15 +207,14 @@ export default function Header() {
               {/* Shop Button */}
               <Link
                 href="/shop"
-                className="inline-flex items-center justify-center gap-2 rounded-full bg-[#E28220] px-6 py-3 text-[13.5px] font-semibold text-white shadow-[0_3px_12px_rgba(226,130,32,0.25)] hover:bg-[#033C72] hover:shadow-lg hover:-translate-y-0.5 transition-all duration-300"
+                className="inline-flex items-center justify-center gap-2 rounded-full bg-[#E28220] px-6 py-3 text-[14px] font-semibold text-[#06284c] hover:bg-[#033C72] hover:text-white transition-colors duration-300"
               >
                 Shop Now
-                <span>→</span>
               </Link>
             </div>
 
             {/* Mobile Actions */}
-            <div className="flex md:hidden items-center gap-2">
+            <div className="flex lg:hidden items-center gap-2">
               <Link
                 href={whatsappLink}
                 target="_blank"
@@ -191,7 +226,10 @@ export default function Header() {
               </Link>
 
               <button
-                onClick={() => setMenuOpen(true)}
+                onClick={() => {
+                  setLoadPhotos(true);
+                  setMenuOpen(true);
+                }}
                 aria-label="Open navigation menu"
                 aria-expanded={menuOpen}
                 aria-controls="mobile-drawer"
@@ -203,61 +241,52 @@ export default function Header() {
           </div>
         </div>
 
-        {/* Desktop Mega Menu */}
+        {/* Desktop Mega Menu: one photo card per category */}
         <div
           id="shop-mega-menu"
           onMouseEnter={openMega}
           onMouseLeave={() => closeMega()}
-          className={`hidden md:block absolute left-0 right-0 top-full bg-white border-t border-[#F1EDE6] shadow-[0_18px_40px_rgba(3,60,114,0.12)] transition-all duration-200 ${
+          className={`hidden lg:block absolute left-0 right-0 top-full overflow-hidden rounded-b-[2rem] bg-white shadow-[0_30px_60px_rgba(3,60,114,0.22)] transition-[opacity,visibility] duration-200 ${
             shopOpen
-              ? "opacity-100 translate-y-0 pointer-events-auto"
-              : "opacity-0 -translate-y-2 pointer-events-none"
+              ? "visible opacity-100"
+              : "invisible opacity-0 pointer-events-none"
           }`}
-          aria-hidden={!shopOpen}
         >
-          <div className="max-w-7xl mx-auto px-5 lg:px-8 py-7 grid grid-cols-[1fr_270px] gap-8">
-            {/* Categories */}
-            <div>
-              <p className="px-3.5 mb-3 text-[11.5px] font-bold uppercase tracking-[0.12em] text-[#94A3B8]">
-                Shop by brand
-              </p>
-              <ul className="grid grid-cols-2 lg:grid-cols-3 gap-x-4 gap-y-1">
-                {shopCategories.map((cat) => (
-                  <li key={cat.name}>
-                    <Link
-                      href={categoryHref(cat)}
-                      onClick={closeAll}
-                      tabIndex={shopOpen ? 0 : -1}
-                      className="group flex flex-col rounded-xl px-3.5 py-3 hover:bg-[#FFF5E9] transition-colors duration-200"
-                    >
-                      <span className="text-[14px] font-semibold text-[#033C72] group-hover:text-[#E28220] transition-colors">
-                        {cat.name}
-                      </span>
-                      <span className="text-[12.5px] text-[#64748B] mt-0.5">
-                        {cat.hint}
-                      </span>
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-            </div>
+          <div className="max-w-7xl mx-auto px-5 lg:px-8 pt-5 pb-7">
+            <ul className="grid grid-cols-3 gap-4">
+              {shopCategories.map((cat, i) => (
+                <li
+                  key={cat.name}
+                  style={{ transitionDelay: shopOpen ? `${i * 70}ms` : "0ms" }}
+                  className={`transition-[transform,opacity] duration-500 ease-out motion-reduce:transition-none ${
+                    shopOpen ? "translate-y-0 opacity-100" : "translate-y-6 opacity-0"
+                  }`}
+                >
+                  <CategoryCard
+                    cat={cat}
+                    load={loadPhotos}
+                    onClick={closeAll}
+                    className="h-[300px] xl:h-[330px]"
+                  />
+                </li>
+              ))}
+            </ul>
 
-            {/* Side panel */}
-            <div className="rounded-2xl bg-[#033C72] p-6 text-white flex flex-col">
-              <p className="text-[17px] font-semibold leading-snug">
-                Vet tools and farm supplies
-              </p>
-              <p className="mt-2 text-[13px] text-white/75 leading-relaxed">
-                Wholesale and retail prices on every item. Ask us about bulk
-                orders.
-              </p>
-
-              <div className="mt-auto pt-6 space-y-2.5">
+            <div className="mt-4 flex items-center justify-between gap-8 rounded-3xl bg-[#033C72] px-8 py-6 text-white">
+              <div>
+                <p className="text-[18px] font-semibold leading-snug">
+                  Vet tools and farm supplies
+                </p>
+                <p className="mt-1 text-[14px] text-white/80 leading-relaxed">
+                  Wholesale and retail prices on every item. Ask us about bulk
+                  orders.
+                </p>
+              </div>
+              <div className="flex flex-none gap-3">
                 <Link
                   href="/shop"
                   onClick={closeAll}
-                  tabIndex={shopOpen ? 0 : -1}
-                  className="flex items-center justify-center w-full rounded-full bg-[#E28220] px-5 py-3 text-[13.5px] font-semibold text-white hover:bg-white hover:text-[#033C72] transition-colors duration-300"
+                  className="flex items-center justify-center rounded-full bg-[#E28220] px-6 py-3 text-[14px] font-semibold text-[#06284c] hover:bg-white transition-colors duration-300"
                 >
                   View all products
                 </Link>
@@ -265,8 +294,7 @@ export default function Header() {
                   href={whatsappLink}
                   target="_blank"
                   rel="noopener noreferrer"
-                  tabIndex={shopOpen ? 0 : -1}
-                  className="flex items-center justify-center gap-2 w-full rounded-full border border-white/40 px-5 py-3 text-[13.5px] font-semibold text-white hover:bg-[#25D366] hover:border-[#25D366] transition-colors duration-300"
+                  className="flex items-center justify-center gap-2 rounded-full border border-white/50 px-6 py-3 text-[14px] font-semibold text-white hover:bg-[#25D366] hover:border-[#25D366] hover:text-[#06284c] transition-colors duration-300"
                 >
                   <WhatsAppIcon />
                   Ask on WhatsApp
@@ -277,12 +305,20 @@ export default function Header() {
         </div>
       </header>
 
+      {/* Dims the page while the shop menu is open */}
+      <div
+        aria-hidden="true"
+        className={`hidden lg:block fixed inset-0 z-40 bg-[#06284c]/45 transition-opacity duration-300 pointer-events-none ${
+          shopOpen ? "opacity-100" : "opacity-0"
+        }`}
+      />
+
       {/* Mobile Drawer Overlay */}
       {menuOpen && (
         <div
           aria-hidden="true"
           onClick={() => setMenuOpen(false)}
-          className="fixed inset-0 z-[60] bg-[#033C72]/40 backdrop-blur-sm md:hidden"
+          className="fixed inset-0 z-[60] bg-[#033C72]/40 backdrop-blur-sm lg:hidden"
         />
       )}
 
@@ -292,8 +328,8 @@ export default function Header() {
         role="dialog"
         aria-modal="true"
         aria-label="Mobile navigation menu"
-        className={`fixed top-0 right-0 z-[70] h-full w-[300px] max-w-[85vw] bg-white shadow-2xl transition-transform duration-300 ease-out md:hidden flex flex-col ${
-          menuOpen ? "translate-x-0" : "translate-x-full"
+        className={`fixed top-0 right-0 z-[70] h-full w-[380px] max-w-[88vw] bg-white shadow-2xl transition-[transform,visibility] duration-300 ease-out lg:hidden flex flex-col ${
+          menuOpen ? "visible translate-x-0" : "invisible translate-x-full"
         }`}
       >
         {/* Drawer Header */}
@@ -324,9 +360,9 @@ export default function Header() {
         {/* Drawer Navigation */}
         <nav
           aria-label="Mobile navigation"
-          className="flex-1 overflow-y-auto px-5 py-6"
+          className="flex-1 overflow-y-auto px-4 py-4"
         >
-          <ul className="space-y-2">
+          <ul className="space-y-0.5">
             {navLinks.map((link) =>
               link.mega ? (
                 <li key={link.name}>
@@ -335,9 +371,8 @@ export default function Header() {
                     onClick={() => setMobileShopOpen((v) => !v)}
                     aria-expanded={mobileShopOpen}
                     aria-controls="mobile-shop-list"
-                    className="w-full flex items-center gap-3 px-4 py-4 rounded-xl text-[15px] font-semibold text-[#334155] hover:text-[#E28220] hover:bg-[#FFF5E9] transition-all duration-300"
+                    className="w-full flex items-center px-3 py-3.5 rounded-xl text-[17px] font-semibold text-[#033C72] hover:bg-[#FFF5E9] transition-colors duration-300"
                   >
-                    <span className="w-2 h-2 rounded-full bg-[#E28220] opacity-60" />
                     {link.name}
                     <span className="ml-auto text-[#E28220]">
                       <ChevronIcon open={mobileShopOpen} />
@@ -352,29 +387,31 @@ export default function Header() {
                         : "grid-rows-[0fr] opacity-0"
                     }`}
                   >
-                    <ul className="overflow-hidden ml-6 border-l border-[#F1EDE6] pl-3">
-                      <li>
+                    <ul
+                      className={`overflow-hidden space-y-2.5 px-1 ${
+                        mobileShopOpen ? "visible" : "invisible"
+                      }`}
+                    >
+                      {shopCategories.map((cat) => (
+                        <li key={cat.name}>
+                          <CategoryCard
+                            cat={cat}
+                            load={loadPhotos}
+                            onClick={closeAll}
+                            small
+                            className="h-[116px]"
+                          />
+                        </li>
+                      ))}
+                      <li className="pb-3">
                         <Link
                           href="/shop"
                           onClick={closeAll}
-                          tabIndex={mobileShopOpen ? 0 : -1}
-                          className="block px-3 py-2.5 rounded-lg text-[14px] font-semibold text-[#E28220] hover:bg-[#FFF5E9]"
+                          className="block rounded-xl px-3 py-2.5 text-[15px] font-semibold text-[#A8560B] hover:bg-[#FFF5E9]"
                         >
                           All products
                         </Link>
                       </li>
-                      {shopCategories.map((cat) => (
-                        <li key={cat.name}>
-                          <Link
-                            href={categoryHref(cat)}
-                            onClick={closeAll}
-                            tabIndex={mobileShopOpen ? 0 : -1}
-                            className="block px-3 py-2.5 rounded-lg text-[14px] text-[#334155] hover:text-[#E28220] hover:bg-[#FFF5E9] transition-colors"
-                          >
-                            {cat.name}
-                          </Link>
-                        </li>
-                      ))}
                     </ul>
                   </div>
                 </li>
@@ -383,13 +420,14 @@ export default function Header() {
                   <Link
                     href={link.href}
                     onClick={() => setMenuOpen(false)}
-                    className="flex items-center gap-3 px-4 py-4 rounded-xl text-[15px] font-semibold text-[#334155] hover:text-[#E28220] hover:bg-[#FFF5E9] transition-all duration-300 group"
+                    aria-current={isActive(link.href) ? "page" : undefined}
+                    className={`flex items-center px-3 py-3.5 rounded-xl text-[17px] font-semibold transition-colors duration-300 ${
+                      isActive(link.href)
+                        ? "bg-[#FFF5E9] text-[#A8560B]"
+                        : "text-[#033C72] hover:bg-[#FFF5E9]"
+                    }`}
                   >
-                    <span className="w-2 h-2 rounded-full bg-[#E28220] opacity-60 group-hover:opacity-100 transition-opacity" />
                     {link.name}
-                    <span className="ml-auto text-[#E28220] opacity-0 group-hover:opacity-100 transition-opacity">
-                      →
-                    </span>
                   </Link>
                 </li>
               )
@@ -397,7 +435,7 @@ export default function Header() {
           </ul>
 
           {/* Mobile CTA Buttons */}
-          <div className="mt-8 space-y-3">
+          <div className="mt-5 space-y-3">
             <Link
               href="/booking"
               onClick={() => setMenuOpen(false)}
@@ -409,16 +447,16 @@ export default function Header() {
             <Link
               href="/shop"
               onClick={() => setMenuOpen(false)}
-              className="flex items-center justify-center w-full rounded-full bg-[#E28220] px-5 py-3.5 text-[14px] font-semibold text-white shadow-md hover:bg-[#033C72] transition-all duration-300"
+              className="flex items-center justify-center w-full rounded-full bg-[#E28220] px-5 py-3.5 text-[14px] font-semibold text-[#06284c] hover:bg-[#033C72] hover:text-white transition-colors duration-300"
             >
-              Shop Now →
+              Shop Now
             </Link>
 
             <Link
               href={whatsappLink}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-center justify-center gap-2 w-full rounded-full bg-[#25D366] px-5 py-3.5 text-[14px] font-semibold text-white hover:bg-[#1DA851] transition-all duration-300"
+              className="flex items-center justify-center gap-2 w-full rounded-full bg-[#25D366] px-5 py-3.5 text-[14px] font-semibold text-[#06284c] hover:bg-[#4be083] transition-all duration-300"
             >
               <WhatsAppIcon />
               Chat on WhatsApp
@@ -434,6 +472,101 @@ export default function Header() {
         </div>
       </aside>
     </>
+  );
+}
+
+/* A shop category with its photo behind the name */
+function CategoryCard({ cat, load, small = false, className = "", ...props }) {
+  return (
+    <Link
+      href={categoryHref(cat)}
+      className={`group relative isolate flex items-end overflow-hidden bg-[#033C72] focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-[-6px] focus-visible:outline-[#E28220] ${
+        small ? "rounded-2xl" : "rounded-3xl"
+      } ${className}`}
+      {...props}
+    >
+      {load && (
+        // plain <img>, so photos from other websites work without next.config changes
+        // eslint-disable-next-line @next/next/no-img-element
+        <img
+          src={cat.image}
+          alt=""
+          style={{
+            objectPosition: cat.position,
+            top: cat.lift && !small ? "-22%" : 0,
+            height: cat.lift && !small ? "122%" : "100%",
+          }}
+          className="absolute inset-x-0 -z-20 w-full max-w-none object-cover transition-transform duration-700 ease-out group-hover:scale-[1.07] motion-reduce:transition-none motion-reduce:group-hover:scale-100"
+        />
+      )}
+      <span
+        className={`absolute inset-0 -z-10 ${
+          small
+            ? "bg-gradient-to-r from-[#06284c]/90 via-[#06284c]/55 to-transparent"
+            : "bg-gradient-to-t from-[#06284c]/95 via-[#06284c]/30 to-transparent"
+        }`}
+      />
+      <span
+        className={`flex w-full items-end justify-between gap-4 ${
+          small ? "p-4" : "p-6"
+        }`}
+      >
+        <span>
+          <span
+            className={`block font-semibold leading-tight text-white ${
+              small ? "text-[18px]" : "text-[24px]"
+            }`}
+          >
+            {cat.name}
+          </span>
+          <span className={`mt-1 block text-white/90 ${small ? "text-[13px]" : "text-[14.5px]"}`}>
+            {cat.hint}
+          </span>
+        </span>
+        <span
+          className={`flex flex-none items-center justify-center rounded-full bg-white text-[#033C72] transition-colors duration-300 group-hover:bg-[#E28220] ${
+            small ? "h-9 w-9" : "h-12 w-12"
+          }`}
+        >
+          <ArrowIcon />
+        </span>
+      </span>
+    </Link>
+  );
+}
+
+/* The orange curve from the logo, drawn under the current page */
+function Swoosh({ show }) {
+  return (
+    <svg
+      viewBox="0 0 100 10"
+      preserveAspectRatio="none"
+      aria-hidden="true"
+      className={`absolute bottom-0.5 left-3 right-3 h-[7px] w-[calc(100%-1.5rem)] origin-left transition-transform duration-300 motion-reduce:transition-none ${
+        show ? "scale-x-100" : "scale-x-0 group-hover:scale-x-100"
+      }`}
+    >
+      <path d="M0 1C30 11 72 11 100 0 72 7 30 7 0 1Z" fill="#E28220" />
+    </svg>
+  );
+}
+
+/* Arrow Icon */
+function ArrowIcon() {
+  return (
+    <svg
+      width="18"
+      height="18"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="2"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden="true"
+    >
+      <path d="M5 12h14M13 6l6 6-6 6" />
+    </svg>
   );
 }
 
