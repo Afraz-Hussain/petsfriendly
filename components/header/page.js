@@ -12,6 +12,7 @@ const navLinks = [
   { name: "About Us", href: "/about" },
   { name: "Shop", href: "/shop", mega: true },
   { name: "Boarding", href: "/boarding" },
+   { name: "Our Packages", href: "/packages" },
   { name: "Booking", href: "/booking" },
 ];
 

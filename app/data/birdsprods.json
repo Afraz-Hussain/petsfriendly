@@ -219,26 +219,8 @@
     "description": "Caniverm Forte deworming tablets for dogs and cats.",
     "image": "imgs/petpics/022.avif"
   },
-  {
-    "id": 23,
-    "name": "Steel Pet Bowl 16cm",
-    "category": "Bowls & Feeders",
-    "price_wholesale": 345,
-    "price_retail": null,
-    "unit": "per piece",
-    "description": "16cm colored stainless steel pet bowl.",
-    "image": "imgs/petpics/023.avif"
-  },
-  {
-    "id": 24,
-    "name": "Steel Pet Bowl 18cm",
-    "category": "Bowls & Feeders",
-    "price_wholesale": 390,
-    "price_retail": null,
-    "unit": "per piece",
-    "description": "18cm colored stainless steel pet bowl.",
-    "image": "imgs/petpics/023.avif"
-  },
+ 
+ 
   {
     "id": 25,
     "name": "Steel Pet Bowl 22cm",
@@ -247,7 +229,7 @@
     "price_retail": null,
     "unit": "per piece",
     "description": "22cm colored stainless steel pet bowl.",
-    "image": "imgs/petpics/023.avif"
+    "image": "imgs/petpics/bowl1.avif"
   },
   {
     "id": 26,
@@ -257,7 +239,7 @@
     "price_retail": null,
     "unit": "per piece",
     "description": "26cm colored stainless steel pet bowl.",
-    "image": "imgs/petpics/023.avif"
+    "image": "imgs/petpics/bowl2.avif"
   },
   {
     "id": 27,
@@ -267,7 +249,7 @@
     "price_retail": null,
     "unit": "per piece",
     "description": "Medium Elizabethan collar for dogs and cats.",
-    "image": "imgs/petpics/27_ELIZABETHAN_COLLAR_E_COLLAR_MEDIUM.png"
+    "image": "imgs/petpics/col1.avif"
   },
   {
     "id": 28,
@@ -277,7 +259,7 @@
     "price_retail": null,
     "unit": "per piece",
     "description": "Large Elizabethan collar for dogs and cats.",
-    "image": "imgs/petpics/28_ELIZABETHAN_COLLAR_E_COLLAR_LARGE.png"
+    "image": "imgs/petpics/col2.avif"
   },
   {
     "id": 29,
@@ -287,7 +269,7 @@
     "price_retail": null,
     "unit": "per piece",
     "description": "Premium soft pet house bed.",
-    "image": "imgs/petpics/29_PREMIUM_PET_HOUSE_CM_BED.png"
+    "image": "imgs/petpics/bed1.avif"
   },
   {
     "id": 30,
@@ -367,7 +349,7 @@
     "price_retail": null,
     "unit": "per piece",
     "description": "Medium round cat bowl.",
-    "image": "imgs/petpics/37_ROUND_CAT_BOWL_MEDIUM.png"
+    "image": "imgs/petpics/round2.avif"
   },
   {
     "id": 38,
@@ -377,17 +359,17 @@
     "price_retail": null,
     "unit": "per piece",
     "description": "Large round cat bowl.",
-    "image": "imgs/petpics/38_ROUND_CAT_BOWL_LARGE.png"
+    "image": "imgs/petpics/round1.avif"
   },
   {
     "id": 39,
-    "name": "Lint Remover Rabbit Shape",
+    "name": "Lint Remover cat Shape",
     "category": "Accessories",
     "price_wholesale": 470,
     "price_retail": null,
     "unit": "per piece",
     "description": "Rabbit-shaped lint remover for pet hair.",
-    "image": "imgs/petpics/39_LINT_REMOVER_RABBIT_SHAPE.png"
+    "image": "imgs/petpics/lint.avif"
   },
   {
     "id": 40,
@@ -417,7 +399,7 @@
     "price_retail": null,
     "unit": "per piece",
     "description": "Large litter scoop.",
-    "image": "imgs/petpics/42_LITTER_SCOOP_LARGE.png"
+    "image": "imgs/petpics/litter.avif"
   },
   {
     "id": 43,
@@ -447,7 +429,7 @@
     "price_retail": null,
     "unit": "per piece",
     "description": "Foldable metal cage for pets.",
-    "image": "imgs/petpics/45_PET_FOLDABLE_CAGE.png"
+    "image": "imgs/petpics/pet2.avif"
   },
   {
     "id": 46,
@@ -457,7 +439,7 @@
     "price_retail": null,
     "unit": "per piece",
     "description": "Luxury perfumed shampoo for cats.",
-    "image": "imgs/petpics/46_LUXURY_PERFUMED_CAT_SHAMPOO.png"
+    "image": "imgs/petpics/perfume.avif"
   },
   {
     "id": 47,
@@ -567,7 +549,7 @@
     "price_retail": null,
     "unit": "per piece",
     "description": "Small litter scoop.",
-    "image": "imgs/petpics/57_SMALL_LITTLE_SCOOP.png"
+    "image": "imgs/petpics/small1.avif"
   },
   {
     "id": 58,
@@ -577,7 +559,7 @@
     "price_retail": null,
     "unit": "per piece",
     "description": "Imported litter scoop.",
-    "image": "imgs/petpics/58_PAWCOMFORT_IMPORTED_PORTION.png"
+    "image": "imgs/petpics/pawcom.avif"
   },
   {
     "id": 59,
@@ -627,7 +609,7 @@
     "price_retail": null,
     "unit": "per piece",
     "description": "Large double-roof pet house.",
-    "image": "imgs/petpics/63_LARGE_PET_DOUBLE_HOUSE.png"
+    "image": "imgs/petpics/lbed.avif"
   },
   {
     "id": 64,
@@ -637,7 +619,7 @@
     "price_retail": null,
     "unit": "per piece",
     "description": "Small litter tray.",
-    "image": "imgs/petpics/64_SMALL_LITTLE_TRAY_Z.png"
+    "image": "imgs/petpics/smalll.avif"
   },
   {
     "id": 65,
@@ -647,7 +629,7 @@
     "price_retail": null,
     "unit": "per piece",
     "description": "Paw-shaped hand grooming brush for cats and dogs.",
-    "image": "imgs/petpics/65_PAW_SHAPE_PET_GROOMING_HAND_BRUSH_FOR_CAT_DOGS.png"
+    "image": "imgs/petpics/pawshape.avif"
   },
   {
     "id": 66,
@@ -667,7 +649,7 @@
     "price_retail": null,
     "unit": "per piece",
     "description": "Sunflower-shaped plush pet bed.",
-    "image": "imgs/petpics/67_SUNFLOWER_PET_BED.png"
+    "image": "imgs/petpics/sun.avif"
   },
   {
     "id": 68,
@@ -697,7 +679,7 @@
     "price_retail": null,
     "unit": "per piece",
     "description": "Astronaut-style transparent travel backpack for pets.",
-    "image": "imgs/petpics/70_ASTRONAUT_PET_TRAVEL_BACKPACK.png"
+    "image": "imgs/petpics/austronut-bag-pack.avif"
   },
   {
     "id": 71,
@@ -717,7 +699,7 @@
     "price_retail": null,
     "unit": "per piece",
     "description": "3-in-1 electric steamy grooming brush with handle.",
-    "image": "imgs/petpics/72_3_IN_1_ELECTRIC_STEAMY_PET_GROOMING_BRUSH_WITH_HANDLE.png"
+    "image": "imgs/petpics/3in1.avif"
   },
   {
     "id": 73,
@@ -727,7 +709,7 @@
     "price_retail": null,
     "unit": "per piece",
     "description": "Frog-shaped plush cat bed.",
-    "image": "imgs/petpics/73_FROG_SHAPE_CAT_BED.png"
+    "image": "imgs/petpics/frog-shape-bed.avif"
   },
   {
     "id": 74,
@@ -737,7 +719,7 @@
     "price_retail": null,
     "unit": "per piece",
     "description": "16cm non-slip stainless steel pet bowl.",
-    "image": "imgs/petpics/74_NON_SLIP_STAINLESS_STEEL_PET_BOWL_16CM.png"
+    "image": "imgs/petpics/bowl3.avif"
   },
   {
     "id": 75,
@@ -768,7 +750,7 @@
     "price_retail": null,
     "unit": "per piece",
     "description": "Large portable foldable kennel playpen.",
-    "image": "imgs/petpics/78_PORTABLE_FOLDABLE_KENNEL_PLAYPEN_LARGE.png"
+    "image": "imgs/petpics/pic1.avif"
   },
   {
     "id": 79,
@@ -828,7 +810,7 @@
     "price_retail": null,
     "unit": "per piece",
     "description": "Small cat litter tray.",
-    "image": "imgs/petpics/84_CAT_LITTER_TRAY_SMALL.png"
+    "image": "imgs/petpics/smalltray.avif"
   },
   {
     "id": 85,
