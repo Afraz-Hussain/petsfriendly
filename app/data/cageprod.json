@@ -1,0 +1,79 @@
+[
+  {
+    "id": 1,
+    "name": "Cockatiel Flight Cage",
+    "category": "Cages",
+    "type": "Cockatiel",
+    "dimensions": "24\" x 18\" x 24\" (60 x 45 x 60 cm)",
+    "price": 6500,
+    "unit": "per cage",
+    "description": "Spacious rectangular wire cage designed for active cockatiels with room for perches, toys, and daily exercise.",
+    "image": "imgs/cages/pic01.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Lovebird Breeding & Flight Cage",
+    "category": "Cages",
+    "type": "Lovebird",
+    "dimensions": "24\" x 18\" x 24\" (60 x 45 x 60 cm)",
+    "price": 6500,
+    "unit": "per cage",
+    "description": "Durable horizontal-bar flight cage ideal for lovebirds, supporting social activity, perches, and toys.",
+    "image": "imgs/cages/pic02.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Budgerigar Wide Wire Cage",
+    "category": "Cages",
+    "type": "Budgerigar",
+    "dimensions": "24\" x 18\" x 18\" (60 x 45 x 45 cm)",
+    "price": 4500,
+    "unit": "per cage",
+    "description": "Wide rectangular wire cage with narrow bar spacing for budgies to hop, climb, and exercise comfortably.",
+    "image": "imgs/cages/Budgerigar.webp"
+  },
+  {
+    "id": 4,
+    "name": "Alexandrine Parakeet Heavy-Duty Cage",
+    "category": "Cages",
+    "type": "Alexandrine Parakeet",
+    "dimensions": "36\" x 24\" x 26\" (91 x 60 x 66 cm)",
+    "price": 14500,
+    "unit": "per cage",
+    "description": "Heavy-duty wrought iron wire cage built with thick bars and secure latches for larger parakeets.",
+    "image": "imgs/cages/Alexandrine.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Finch Narrow-Spacing Cage",
+    "category": "Cages",
+    "type": "Finch",
+    "dimensions": "18\" x 18\" x 18\" (45 x 45 x 45 cm)",
+    "price": 3200,
+    "unit": "per cage",
+    "description": "Compact wire cage with narrow bar spacing to safely house small finches while allowing easy movement.",
+    "image": "imgs/cages/Finch05.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Hens Walk-In Wire Enclosure (Medium)",
+    "category": "Cages",
+    "type": "Hens",
+    "dimensions": "4ft x 4ft x 3ft",
+    "price": 18000,
+    "unit": "per enclosure",
+    "description": "Sturdy wire poultry enclosure suitable for keeping a small group of backyard hens safely.",
+    "image": "imgs/cages/hens-cage06.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Hens Walk-In Wire Enclosure (Large)",
+    "category": "Cages",
+    "type": "Hens",
+    "dimensions": "6ft x 4ft x 3ft",
+    "price": 24000,
+    "unit": "per enclosure",
+    "description": "Extra-large poultry run enclosure giving multiple hens ample space to move, roost, and breed.",
+    "image": "imgs/cages/hens-cage07.jpg"
+  }
+]

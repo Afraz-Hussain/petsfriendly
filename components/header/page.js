@@ -13,6 +13,7 @@ const navLinks = [
   { name: "About Us", href: "/about" },
   { name: "Shop", href: "/shop", mega: true },
   { name: "Boarding", href: "/boarding" },
+ 
   { name: "Our Packages", href: "/packages" },
   { name: "Booking", href: "/booking" },
 ];
@@ -45,6 +46,15 @@ const shopCategories = [
     href: "/eggs",
     image:
       "https://images.unsplash.com/photo-1546272989-40c92939c6c2?auto=format&fit=crop&w=900&q=80",
+    position: "50% 55%",
+  },
+
+  {
+    name: "Pets Cages",
+    hint: "Cages for your pets",
+    href: "/shop/cage",
+    image:
+      "https://images.pexels.com/photos/2888319/pexels-photo-2888319.jpeg",
     position: "50% 55%",
   },
 ];
@@ -253,7 +263,7 @@ export default function Header() {
           }`}
         >
           <div className="max-w-7xl mx-auto px-5 lg:px-8 pt-5 pb-7">
-            <ul className="grid grid-cols-3 gap-4">
+            <ul className="grid grid-cols-4 gap-3">
               {shopCategories.map((cat, i) => (
                 <li
                   key={cat.name}

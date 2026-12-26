@@ -1,3 +1,4 @@
+import CagesSection from "./cageView";
 import ContactCTA from "./ContactCTA";
 import HomeView from "./HomeView";
 import ProductView from "./ProductView";
@@ -8,6 +9,7 @@ export default function Home() {
     <div>
       <HomeView />
       <ProductView />
+      <CagesSection/>
       <ContactCTA/>
       <Services/>
     </div>
