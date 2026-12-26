@@ -75,5 +75,527 @@
     "unit": "per enclosure",
     "description": "Extra-large poultry run enclosure giving multiple hens ample space to move, roost, and breed.",
     "image": "imgs/cages/hens-cage07.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Folding Heavy Weight Bird Cage 24×24×24 – 3 Portion, 10 Number Wire",
+    "category": "Cages",
+    "type": "Heavy Weight Folding",
+    "dimensions": "24\" x 24\" x 24\" (60 x 60 x 60 cm)",
+    "price": 21500,
+    "unit": "per cage",
+    "description": "Heavy weight folding cage with 3 portions, made of 10 number wire.",
+    "image": "https://alibirdcage.pk/wp-content/uploads/2026/09/c251.jpg",
+    "images": [
+      "https://alibirdcage.pk/wp-content/uploads/2026/09/c251.jpg",
+      "https://alibirdcage.pk/wp-content/uploads/2026/09/c251-1.jpg"
+    ]
+  },
+  
+  {
+    "id": 10,
+    "name": "18” Tame fancy cage | plastic tray|",
+    "category": "Cages",
+    "type": "Hand Tame",
+    "dimensions": "18\"",
+    "price": 15000,
+    "unit": "per cage",
+    "description": "Fancy cage for hand tame birds. Includes plastic tray.",
+    "image": "https://alibirdcage.pk/wp-content/uploads/2026/07/4158172E-1248-45DA-A01B-2FDBE91418B4-650x650.png",
+    "images": [
+      "https://alibirdcage.pk/wp-content/uploads/2026/07/4158172E-1248-45DA-A01B-2FDBE91418B4-650x650.png",
+      "https://alibirdcage.pk/wp-content/uploads/2026/07/404D4CEE-D52E-4BF2-9E34-D6D46CA8B9EE-650x650.png"
+    ]
+  },
+  
+  {
+    "id": 12,
+    "name": "Baby fancy tame | plastic pots |",
+    "category": "Cages",
+    "type": "Hand Tame",
+    "dimensions": "",
+    "price": 7000,
+    "unit": "per cage",
+    "description": "Fancy cage for hand tame birds. Includes plastic pots.",
+    "image": "https://alibirdcage.pk/wp-content/uploads/2026/07/0A48EC34-8821-4350-A2B5-B68B34E87A7B-650x650.png",
+    "images": [
+      "https://alibirdcage.pk/wp-content/uploads/2026/07/0A48EC34-8821-4350-A2B5-B68B34E87A7B-650x650.png",
+      "https://alibirdcage.pk/wp-content/uploads/2026/07/F09D7C7C-DFF8-4CD5-96CA-ADC457F6BE89-650x650.png"
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Baby fancy tame | Steel pots |",
+    "category": "Cages",
+    "type": "Hand Tame",
+    "dimensions": "",
+    "price": 8000,
+    "unit": "per cage",
+    "description": "Fancy cage for hand tame birds. Includes steel pots.",
+    "image": "https://alibirdcage.pk/wp-content/uploads/2026/07/026F0BFB-C92C-482E-A5E6-01A3E6A94BB7-650x650.png",
+    "images": [
+      "https://alibirdcage.pk/wp-content/uploads/2026/07/026F0BFB-C92C-482E-A5E6-01A3E6A94BB7-650x650.png",
+      "https://alibirdcage.pk/wp-content/uploads/2026/07/08BFD7BB-7937-4F16-8DA7-50EB95ADA8C2-650x650.png"
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Fancy Gol Cage Model | Tame Bird Cage",
+    "category": "Cages",
+    "type": "Hand Tame",
+    "dimensions": "",
+    "price": null,
+    "unit": "per cage",
+    "description": "Fancy cage for hand tame birds.",
+    "image": "https://alibirdcage.pk/wp-content/uploads/2026/07/Fancy-Gol-Cage-Model-Tame-Bird-Cage-600x650.jpg"
+  },
+  {
+    "id": 15,
+    "name": "Fancy Hut | Small | Cage (سمال کوٹھی)",
+    "category": "Cages",
+    "type": "Fancy Hut",
+    "dimensions": "",
+    "price": null,
+    "unit": "per cage",
+    "description": "Foldable hut style (kothi) bird cage.",
+    "image": "https://alibirdcage.pk/wp-content/uploads/2026/07/Fancy-Hut-Small-Cage-%D8%B3%D9%85%D8%A7%D9%84-%DA%A9%D9%88%D9%B9%DA%BE%DB%8C.jpg"
+  },
+  {
+    "id": 16,
+    "name": "Fancy Hut Domestic Cage | Baby Cage | Foldable Cage ( بےبی کوٹھی)",
+    "category": "Cages",
+    "type": "Fancy Hut",
+    "dimensions": "",
+    "price": null,
+    "unit": "per cage",
+    "description": "Foldable hut style (kothi) bird cage.",
+    "image": "https://alibirdcage.pk/wp-content/uploads/2026/07/Fancy-Hut-Domestic-Cage-Baby-Cage-650x650.jpg"
+  },
+  {
+    "id": 17,
+    "name": "Fancy Hut Domestic Cage | Excel Cage | Foldable Cage (ایکسل کیج کوٹھی)",
+    "category": "Cages",
+    "type": "Fancy Hut",
+    "dimensions": "",
+    "price": null,
+    "unit": "per cage",
+    "description": "Foldable hut style (kothi) bird cage.",
+    "image": "https://alibirdcage.pk/wp-content/uploads/2026/07/Fancy-Hut-Domestic-Cage-Excel-Cage-Foldable-Cage-%D8%A7%DB%8C%DA%A9%D8%B3%D9%84-%DA%A9%DB%8C%D8%AC-%DA%A9%D9%88%D9%B9%DA%BE%DB%8C-1-650x650.jpg"
+  },
+  {
+    "id": 18,
+    "name": "Fancy Hut Domestic Cage | Normal Cage | Foldable Cage ( نارمل کیج کوٹھی)",
+    "category": "Cages",
+    "type": "Fancy Hut",
+    "dimensions": "",
+    "price": null,
+    "unit": "per cage",
+    "description": "Foldable hut style (kothi) bird cage.",
+    "image": "https://alibirdcage.pk/wp-content/uploads/2026/07/Fancy-Hut-Domestic-Cage-Norma-Cage-Foldable-Cage-%D9%86%D8%A7%D8%B1%D9%85%D9%84-%DA%A9%DB%8C%D8%AC-%DA%A9%D9%88%D9%B9%DA%BE%DB%8C.jpg"
+  },
+  {
+    "id": 19,
+    "name": "Fancy Hut Domestic Cage | Regular Cage | Foldable Cage ( ریگولر کیج کوٹھی)",
+    "category": "Cages",
+    "type": "Fancy Hut",
+    "dimensions": "",
+    "price": null,
+    "unit": "per cage",
+    "description": "Foldable hut style (kothi) bird cage.",
+    "image": "https://alibirdcage.pk/wp-content/uploads/2026/07/Fancy-Hut-Domestic-Cage-Regular-Cage-Foldable-Cage-%D8%B1%DB%8C%DA%AF%D9%88%D9%84%D8%B1-%DA%A9%DB%8C%D8%AC-%DA%A9%D9%88%D9%B9%DA%BE%DB%8C-650x650.jpg"
+  },
+  {
+    "id": 20,
+    "name": "Fancy Hut Domestic Cage | Rocket Cage | Foldable Cage ( راکٹ کیج کوٹھی)",
+    "category": "Cages",
+    "type": "Fancy Hut",
+    "dimensions": "",
+    "price": null,
+    "unit": "per cage",
+    "description": "Foldable hut style (kothi) bird cage.",
+    "image": "https://alibirdcage.pk/wp-content/uploads/2026/07/Fancy-Hut-Domestic-Cage-Rocket-Cage-Foldable-Cage-%D8%B1%D8%A7%DA%A9%D9%B9-%DA%A9%DB%8C%D8%AC-%DA%A9%D9%88%D9%B9%DA%BE%DB%8C.jpg"
+  },
+  {
+    "id": 21,
+    "name": "Fancy Hut Domestic Cage | Super Cage | Foldable Cage ( سپر کیج کوٹھی)",
+    "category": "Cages",
+    "type": "Fancy Hut",
+    "dimensions": "",
+    "price": null,
+    "unit": "per cage",
+    "description": "Foldable hut style (kothi) bird cage.",
+    "image": "https://alibirdcage.pk/wp-content/uploads/2026/07/Fancy-Hut-Domestic-Cage-Super-Cage-Foldable-Cage-%D8%B3%D9%BE%D8%B1-%DA%A9%DB%8C%D8%AC-%DA%A9%D9%88%D9%B9%DA%BE%DB%8C-1.jpg"
+  },
+  {
+    "id": 22,
+    "name": "Fancy Tame | Excel 4ft | cage",
+    "category": "Cages",
+    "type": "Hand Tame",
+    "dimensions": "4ft",
+    "price": null,
+    "unit": "per cage",
+    "description": "Fancy cage for hand tame birds.",
+    "image": "https://alibirdcage.pk/wp-content/uploads/2026/07/Fancy-Tame-Excel-4ft-cage.jpg"
+  },
+  {
+    "id": 23,
+    "name": "Fancy Tame | Excel 4ft with Partition |",
+    "category": "Cages",
+    "type": "Hand Tame",
+    "dimensions": "4ft",
+    "price": null,
+    "unit": "per cage",
+    "description": "Fancy cage for hand tame birds. Has a partition.",
+    "image": "https://alibirdcage.pk/wp-content/uploads/2026/07/Fancy-Tame-Exce-4ft-with-Partition-650x650.jpg"
+  },
+  {
+    "id": 24,
+    "name": "Fancy Tame | Grey Classic Model | Tame Bird cage",
+    "category": "Cages",
+    "type": "Hand Tame",
+    "dimensions": "",
+    "price": null,
+    "unit": "per cage",
+    "description": "Fancy cage for hand tame birds.",
+    "image": "https://alibirdcage.pk/wp-content/uploads/2026/07/Fancy-Tame-Grey-Classic-Model-Tame-Bird-cage-600x650.jpg"
+  },
+  {
+    "id": 25,
+    "name": "Fancy Tame | Jumbo 2.5ft | cage",
+    "category": "Cages",
+    "type": "Hand Tame",
+    "dimensions": "2.5ft",
+    "price": null,
+    "unit": "per cage",
+    "description": "Fancy cage for hand tame birds.",
+    "image": "https://alibirdcage.pk/wp-content/uploads/2026/07/Fancy-Tame-Jumbo-2.5ft-cage.jpg"
+  },
+  {
+    "id": 26,
+    "name": "Fancy Tame | Normal 2ft | cage",
+    "category": "Cages",
+    "type": "Hand Tame",
+    "dimensions": "2ft",
+    "price": null,
+    "unit": "per cage",
+    "description": "Fancy cage for hand tame birds.",
+    "image": "https://alibirdcage.pk/wp-content/uploads/2026/07/Fancy-Tame-Normal-2ft-cage.jpg"
+  },
+  {
+    "id": 27,
+    "name": "Fancy Tame | Regular 18″ | cages",
+    "category": "Cages",
+    "type": "Hand Tame",
+    "dimensions": "18\"",
+    "price": null,
+    "unit": "per cage",
+    "description": "Fancy cage for hand tame birds.",
+    "image": "https://alibirdcage.pk/wp-content/uploads/2026/07/Fancy-Tame-Regular-18%E2%80%B3-cages.jpg"
+  },
+  {
+    "id": 28,
+    "name": "Fancy Tame | Rocket 20″ | cage",
+    "category": "Cages",
+    "type": "Hand Tame",
+    "dimensions": "20\"",
+    "price": null,
+    "unit": "per cage",
+    "description": "Fancy cage for hand tame birds.",
+    "image": "https://alibirdcage.pk/wp-content/uploads/2026/07/Fancy-Tame-Rocket-20%E2%80%B3-cage.jpg"
+  },
+  {
+    "id": 29,
+    "name": "Fancy Tame | Super 3ft | cage",
+    "category": "Cages",
+    "type": "Hand Tame",
+    "dimensions": "3ft",
+    "price": null,
+    "unit": "per cage",
+    "description": "Fancy cage for hand tame birds.",
+    "image": "https://alibirdcage.pk/wp-content/uploads/2026/07/Fancy-Tame-Super-3ft-cage.jpg"
+  },
+  {
+    "id": 30,
+    "name": "Folding 15x15x12 | Single Portion (فولڈنگ 1 خانہ)",
+    "category": "Cages",
+    "type": "Domestic Folding",
+    "dimensions": "15\" x 15\" x 12\" (38 x 38 x 30 cm)",
+    "price": 2200,
+    "unit": "per cage",
+    "description": "Foldable domestic bird cage, listed as 1 portion.",
+    "image": "https://alibirdcage.pk/wp-content/uploads/2026/07/NAP_4365-1-650x650.jpg",
+    "images": [
+      "https://alibirdcage.pk/wp-content/uploads/2026/07/NAP_4365-1-650x650.jpg",
+      "https://alibirdcage.pk/wp-content/uploads/2026/07/492f13ee-cba1-4772-a12e-5889eb4e9f9c-650x650.jpeg"
+    ]
+  },
+  {
+    "id": 31,
+    "name": "Folding 18x18x18 | Single Portion (فولڈنگ 1 خانہ)",
+    "category": "Cages",
+    "type": "Domestic Folding",
+    "dimensions": "18\" x 18\" x 18\" (45 x 45 x 45 cm)",
+    "price": null,
+    "unit": "per cage",
+    "description": "Foldable domestic bird cage, listed as 1 portion.",
+    "image": "https://alibirdcage.pk/wp-content/uploads/2026/07/Folding-18x18x18-Single-Portion-%D9%81%D9%88%D9%84%DA%88%D9%86%DA%AF-1-%D8%AE%D8%A7%D9%86%DB%81-650x650.jpeg",
+    "images": [
+      "https://alibirdcage.pk/wp-content/uploads/2026/07/Folding-18x18x18-Single-Portion-%D9%81%D9%88%D9%84%DA%88%D9%86%DA%AF-1-%D8%AE%D8%A7%D9%86%DB%81-650x650.jpeg",
+      "https://alibirdcage.pk/wp-content/uploads/2026/07/1837985e-73d3-4be7-b443-2bab94f2aa4d-650x650.jpeg"
+    ]
+  },
+  {
+    "id": 32,
+    "name": "Folding 24x18x18 | Single + 6 Portion (فولڈنگ 1 خانہ)",
+    "category": "Cages",
+    "type": "Domestic Folding",
+    "dimensions": "24\" x 18\" x 18\" (60 x 45 x 45 cm)",
+    "price": null,
+    "unit": "per cage",
+    "description": "Foldable domestic bird cage, listed as single + 6 portion.",
+    "image": "https://alibirdcage.pk/wp-content/uploads/2026/07/Folding-24x18x18-Single-6-Portion-%D9%81%D9%88%D9%84%DA%88%D9%86%DA%AF-1-%D8%AE%D8%A7%D9%86%DB%81.jpeg"
+  },
+  {
+    "id": 33,
+    "name": "Folding 24x18x18 inches | 2 Portion (فولڈنگ 2 خانہ)",
+    "category": "Cages",
+    "type": "Domestic Folding",
+    "dimensions": "24\" x 18\" x 18\" (60 x 45 x 45 cm)",
+    "price": null,
+    "unit": "per cage",
+    "description": "Foldable domestic bird cage, listed as 2 portion.",
+    "image": "https://alibirdcage.pk/wp-content/uploads/2026/07/Folding-24x18x18-inches-2-Portion-%D9%81%D9%88%D9%84%DA%88%D9%86%DA%AF-2-%D8%AE%D8%A7%D9%86%DB%81-650x650.jpg"
+  },
+  {
+    "id": 34,
+    "name": "Folding 24x24x24 inches | Single Portion (فولڈنگ 1 خانہ)",
+    "category": "Cages",
+    "type": "Domestic Folding",
+    "dimensions": "24\" x 24\" x 24\" (60 x 60 x 60 cm)",
+    "price": null,
+    "unit": "per cage",
+    "description": "Foldable domestic bird cage, listed as 1 portion.",
+    "image": "https://alibirdcage.pk/wp-content/uploads/2026/07/Folding-24x24x24-inches-Single-Portion-%D9%81%D9%88%D9%84%DA%88%D9%86%DA%AF-1-%D8%AE%D8%A7%D9%86%DB%81-650x650.png"
+  },
+  {
+    "id": 35,
+    "name": "Folding 30x18x18 | Single Portion (فولڈنگ 1 خانہ)",
+    "category": "Cages",
+    "type": "Domestic Folding",
+    "dimensions": "30\" x 18\" x 18\" (76 x 45 x 45 cm)",
+    "price": null,
+    "unit": "per cage",
+    "description": "Foldable domestic bird cage, listed as 1 portion.",
+    "image": "https://alibirdcage.pk/wp-content/uploads/2026/07/Folding-30x18x18-Single-Portion-%D9%81%D9%88%D9%84%DA%88%D9%86%DA%AF-1-%D8%AE%D8%A7%D9%86%DB%81.jpeg"
+  },
+  {
+    "id": 36,
+    "name": "Folding 30x18x18 inches | 2 Portion (فولڈنگ 2 خانہ)",
+    "category": "Cages",
+    "type": "Domestic Folding",
+    "dimensions": "30\" x 18\" x 18\" (76 x 45 x 45 cm)",
+    "price": null,
+    "unit": "per cage",
+    "description": "Foldable domestic bird cage, listed as 2 portion.",
+    "image": "https://alibirdcage.pk/wp-content/uploads/2026/07/Folding-30x18x18-inches-2-Portion-%D9%81%D9%88%D9%84%DA%88%D9%86%DA%AF-2-%D8%AE%D8%A7%D9%86%DB%81.jpeg"
+  },
+  {
+    "id": 37,
+    "name": "Folding 30x24x18 inches | Single Portion (فولڈنگ 1 خانہ)",
+    "category": "Cages",
+    "type": "Domestic Folding",
+    "dimensions": "30\" x 24\" x 18\" (76 x 60 x 45 cm)",
+    "price": null,
+    "unit": "per cage",
+    "description": "Foldable domestic bird cage, listed as 1 portion.",
+    "image": "https://alibirdcage.pk/wp-content/uploads/2026/07/Folding-30x24x18-inches-Single-Portion-%D9%81%D9%88%D9%84%DA%88%D9%86%DA%AF-1-%D8%AE%D8%A7%D9%86%DB%81.png"
+  },
+  {
+    "id": 38,
+    "name": "Folding 30x24x18 inches | Single Portion (فولڈنگ 2 خانہ)",
+    "category": "Cages",
+    "type": "Domestic Folding",
+    "dimensions": "30\" x 24\" x 18\" (76 x 60 x 45 cm)",
+    "price": null,
+    "unit": "per cage",
+    "description": "Foldable domestic bird cage, listed as 2 portion.",
+    "image": "https://alibirdcage.pk/wp-content/uploads/2026/07/Folding-30x24x18-inches-Single-Portion-%D9%81%D9%88%D9%84%DA%88%D9%86%DA%AF-2-%D8%AE%D8%A7%D9%86%DB%81-650x650.jpg"
+  },
+  {
+    "id": 39,
+    "name": "Folding 36x18x18 | Single Portion (فولڈنگ 1 خانہ)",
+    "category": "Cages",
+    "type": "Domestic Folding",
+    "dimensions": "36\" x 18\" x 18\" (91 x 45 x 45 cm)",
+    "price": null,
+    "unit": "per cage",
+    "description": "Foldable domestic bird cage, listed as 1 portion.",
+    "image": "https://alibirdcage.pk/wp-content/uploads/2026/07/Folding-36x18x18-Single-Portion-%D9%81%D9%88%D9%84%DA%88%D9%86%DA%AF-1-%D8%AE%D8%A7%D9%86%DB%81-650x650.jpeg"
+  },
+  {
+    "id": 40,
+    "name": "Folding 36x18x18 inches | 2 Portion (فولڈنگ 2 خانہ)",
+    "category": "Cages",
+    "type": "Domestic Folding",
+    "dimensions": "36\" x 18\" x 18\" (91 x 45 x 45 cm)",
+    "price": null,
+    "unit": "per cage",
+    "description": "Foldable domestic bird cage, listed as 2 portion.",
+    "image": "https://alibirdcage.pk/wp-content/uploads/2026/07/Folding-36x18x18-inches-2-Portion-%D9%81%D9%88%D9%84%DA%88%D9%86%DA%AF-2-%D8%AE%D8%A7%D9%86%DB%81.jpg"
+  },
+  {
+    "id": 41,
+    "name": "Folding 36x18x18 inches | 3 Portion (فولڈنگ 3 خانہ)",
+    "category": "Cages",
+    "type": "Domestic Folding",
+    "dimensions": "36\" x 18\" x 18\" (91 x 45 x 45 cm)",
+    "price": null,
+    "unit": "per cage",
+    "description": "Foldable domestic bird cage, listed as 3 portion.",
+    "image": "https://alibirdcage.pk/wp-content/uploads/2026/07/Folding-36x18x18-inches-3-Portion-%D9%81%D9%88%D9%84%DA%88%D9%86%DA%AF-3-%D8%AE%D8%A7%D9%86%DB%81-650x650.jpg"
+  },
+  {
+    "id": 42,
+    "name": "Folding 36x18x24 inches | 2 Portion (فولڈنگ 2 خانہ)",
+    "category": "Cages",
+    "type": "Domestic Folding",
+    "dimensions": "36\" x 18\" x 24\" (91 x 45 x 60 cm)",
+    "price": null,
+    "unit": "per cage",
+    "description": "Foldable domestic bird cage, listed as 2 portion.",
+    "image": "https://alibirdcage.pk/wp-content/uploads/2026/07/Folding-36x18x24-inches-2-Portion-%D9%81%D9%88%D9%84%DA%88%D9%86%DA%AF-2-%D8%AE%D8%A7%D9%86%DB%81-650x650.jpg"
+  },
+  {
+    "id": 43,
+    "name": "Folding 36x24x18 inches | Single Portion (فولڈنگ 1 خانہ)",
+    "category": "Cages",
+    "type": "Domestic Folding",
+    "dimensions": "36\" x 24\" x 18\" (91 x 60 x 45 cm)",
+    "price": null,
+    "unit": "per cage",
+    "description": "Foldable domestic bird cage, listed as 1 portion.",
+    "image": "https://alibirdcage.pk/wp-content/uploads/2026/07/Folding-36x24x18-inches-Single-Portion-%D9%81%D9%88%D9%84%DA%88%D9%86%DA%AF-1-%D8%AE%D8%A7%D9%86%DB%81-650x650.png"
+  },
+  {
+    "id": 44,
+    "name": "Folding 36x24x24 inches | 2 Portion (فولڈنگ 2 خانہ)",
+    "category": "Cages",
+    "type": "Domestic Folding",
+    "dimensions": "36\" x 24\" x 24\" (91 x 60 x 60 cm)",
+    "price": null,
+    "unit": "per cage",
+    "description": "Foldable domestic bird cage, listed as 2 portion.",
+    "image": "https://alibirdcage.pk/wp-content/uploads/2026/07/Folding-36x24x24-inches-2-Portion-%D9%81%D9%88%D9%84%DA%88%D9%86%DA%AF-2-%D8%AE%D8%A7%D9%86%DB%81.jpg"
+  },
+  {
+    "id": 45,
+    "name": "Folding 36x24x24 inches | Single Portion (فولڈنگ 1 خانہ)",
+    "category": "Cages",
+    "type": "Domestic Folding",
+    "dimensions": "36\" x 24\" x 24\" (91 x 60 x 60 cm)",
+    "price": null,
+    "unit": "per cage",
+    "description": "Foldable domestic bird cage, listed as 1 portion.",
+    "image": "https://alibirdcage.pk/wp-content/uploads/2026/07/Folding-36x24x24-inches-Single-Portion-%D9%81%D9%88%D9%84%DA%88%D9%86%DA%AF-1-%D8%AE%D8%A7%D9%86%DB%81.png"
+  },
+  {
+    "id": 46,
+    "name": "Folding 48x18x18 inches | 2 Portion (فولڈنگ 2 خانہ)",
+    "category": "Cages",
+    "type": "Domestic Folding",
+    "dimensions": "48\" x 18\" x 18\" (121 x 45 x 45 cm)",
+    "price": null,
+    "unit": "per cage",
+    "description": "Foldable domestic bird cage, listed as 2 portion.",
+    "image": "https://alibirdcage.pk/wp-content/uploads/2026/07/Folding-48x18x18-inches-2-Portion-%D9%81%D9%88%D9%84%DA%88%D9%86%DA%AF-2-%D8%AE%D8%A7%D9%86%DB%81-650x650.jpg"
+  },
+  {
+    "id": 47,
+    "name": "Folding 48x18x18 inches | 3 Portion (فولڈنگ 3 خانہ)",
+    "category": "Cages",
+    "type": "Domestic Folding",
+    "dimensions": "48\" x 18\" x 18\" (121 x 45 x 45 cm)",
+    "price": null,
+    "unit": "per cage",
+    "description": "Foldable domestic bird cage, listed as 3 portion.",
+    "image": "https://alibirdcage.pk/wp-content/uploads/2026/07/Folding-48x18x18-inches-3-Portion-%D9%81%D9%88%D9%84%DA%88%D9%86%DA%AF-3-%D8%AE%D8%A7%D9%86%DB%81-650x650.jpg"
+  },
+  {
+    "id": 48,
+    "name": "Folding 48x18x24 inches | 2 Portion (فولڈنگ 2 خانہ)",
+    "category": "Cages",
+    "type": "Domestic Folding",
+    "dimensions": "48\" x 18\" x 24\" (121 x 45 x 60 cm)",
+    "price": null,
+    "unit": "per cage",
+    "description": "Foldable domestic bird cage, listed as 2 portion.",
+    "image": "https://alibirdcage.pk/wp-content/uploads/2026/07/Folding-48x18x24-inches-2-Portion-%D9%81%D9%88%D9%84%DA%88%D9%86%DA%AF-2-%D8%AE%D8%A7%D9%86%DB%81-650x650.jpg"
+  },
+  {
+    "id": 49,
+    "name": "Folding 48x24x24 inches | 2 Portion (فولڈنگ 2 خانہ)",
+    "category": "Cages",
+    "type": "Domestic Folding",
+    "dimensions": "48\" x 24\" x 24\" (121 x 60 x 60 cm)",
+    "price": null,
+    "unit": "per cage",
+    "description": "Foldable domestic bird cage, listed as 2 portion.",
+    "image": "https://alibirdcage.pk/wp-content/uploads/2026/07/Folding-48x24x24-inches-2-Portion-%D9%81%D9%88%D9%84%DA%88%D9%86%DA%AF-2-%D8%AE%D8%A7%D9%86%DB%81-650x650.jpg"
+  },
+  {
+    "id": 50,
+    "name": "Folding 48x24x24 inches | Single Portion (فولڈنگ 1 خانہ)",
+    "category": "Cages",
+    "type": "Domestic Folding",
+    "dimensions": "48\" x 24\" x 24\" (121 x 60 x 60 cm)",
+    "price": null,
+    "unit": "per cage",
+    "description": "Foldable domestic bird cage, listed as 1 portion.",
+    "image": "https://alibirdcage.pk/wp-content/uploads/2026/07/Folding-48x24x24-inches-Single-Portion-%D9%81%D9%88%D9%84%DA%88%D9%86%DA%AF-1-%D8%AE%D8%A7%D9%86%DB%81.png"
+  },
+  {
+    "id": 51,
+    "name": "Folding Heavy Weight Bird Cage 36×24×24 – 3 Portion, 10 Number Wire",
+    "category": "Cages",
+    "type": "Heavy Weight Folding",
+    "dimensions": "36\" x 24\" x 24\" (91 x 60 x 60 cm)",
+    "price": 29000,
+    "unit": "per cage",
+    "description": "Heavy weight folding cage with 3 portions, made of 10 number wire.",
+    "image": "https://alibirdcage.pk/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-07-at-12.54.39-AM-650x650.jpeg",
+    "images": [
+      "https://alibirdcage.pk/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-07-at-12.54.39-AM-650x650.jpeg",
+      "https://alibirdcage.pk/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-07-at-12.54.38-AM-650x650.jpeg"
+    ]
+  },
+  {
+    "id": 52,
+    "name": "Folding Heavy Weight Bird Cage 48×24×24 – 3 Portion, 10 Number Wire",
+    "category": "Cages",
+    "type": "Heavy Weight Folding",
+    "dimensions": "48\" x 24\" x 24\" (121 x 60 x 60 cm)",
+    "price": 36000,
+    "unit": "per cage",
+    "description": "Heavy weight folding cage with 3 portions, made of 10 number wire.",
+    "image": "https://alibirdcage.pk/wp-content/uploads/2026/09/C202.jpg",
+    "images": [
+      "https://alibirdcage.pk/wp-content/uploads/2026/09/C202.jpg",
+      "https://alibirdcage.pk/wp-content/uploads/2026/09/MUE_0850-650x650.jpg"
+    ]
+  },
+  {
+    "id": 53,
+    "name": "Jumbo hut Cage | Foldable Cage ( جمبو کیج کوٹھی)",
+    "category": "Cages",
+    "type": "Fancy Hut",
+    "dimensions": "",
+    "price": 2000,
+    "unit": "per cage",
+    "description": "Foldable hut style (kothi) bird cage.",
+    "image": "https://alibirdcage.pk/wp-content/uploads/2026/07/NAP_4574-650x650.jpg",
+    "images": [
+      "https://alibirdcage.pk/wp-content/uploads/2026/07/NAP_4574-650x650.jpg",
+      "https://alibirdcage.pk/wp-content/uploads/2026/07/NAP_4566-650x650.jpg"
+    ]
   }
 ]

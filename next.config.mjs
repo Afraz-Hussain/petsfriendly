@@ -27,6 +27,9 @@ const nextConfig = {
       pathname: "/photos/**",
     },
   ],
+   remotePatterns: [
+      { protocol: "https", hostname: "alibirdcage.pk", pathname: "/wp-content/uploads/**" },
+    ],
 },
 
   turbopack: {
