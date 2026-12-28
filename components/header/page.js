@@ -48,6 +48,14 @@ const shopCategories = [
       "https://images.unsplash.com/photo-1546272989-40c92939c6c2?auto=format&fit=crop&w=900&q=80",
     position: "50% 55%",
   },
+   {
+    name: "Cat Food",
+    hint: "High-quality cat food",
+    href: "/shop/catfood",
+    image:
+      "https://images.pexels.com/photos/20635786/pexels-photo-20635786.jpeg",
+    position: "50% 55%",
+  },
 
   {
     name: "Pets Cages",
@@ -263,7 +271,7 @@ export default function Header() {
           }`}
         >
           <div className="max-w-7xl mx-auto px-5 lg:px-8 pt-5 pb-7">
-            <ul className="grid grid-cols-4 gap-3">
+            <ul className="grid grid-cols-5 gap-3">
               {shopCategories.map((cat, i) => (
                 <li
                   key={cat.name}
@@ -517,25 +525,25 @@ function CategoryCard({ cat, load, small = false, className = "", ...props }) {
         }`}
       />
       <span
-        className={`flex w-full items-end justify-between gap-4 ${
-          small ? "p-4" : "p-6"
+        className={`flex w-full items-end justify-between gap-2 ${
+          small ? "p-4" : "p-4 xl:p-5"
         }`}
       >
         <span>
           <span
             className={`block font-semibold leading-tight text-white ${
-              small ? "text-[18px]" : "text-[24px]"
+              small ? "text-[18px]" : "text-[18px] xl:text-[21px]"
             }`}
           >
             {cat.name}
           </span>
-          <span className={`mt-1 block text-white/90 ${small ? "text-[13px]" : "text-[14.5px]"}`}>
+          <span className={`mt-1 block text-white/90 ${small ? "text-[13px]" : "text-[13px] xl:text-[14px]"}`}>
             {cat.hint}
           </span>
         </span>
         <span
           className={`flex flex-none items-center justify-center rounded-full bg-white text-[#033C72] transition-colors duration-300 group-hover:bg-[#E28220] ${
-            small ? "h-9 w-9" : "h-12 w-12"
+            small ? "h-9 w-9" : "h-9 w-9 xl:h-11 xl:w-11"
           }`}
         >
           <ArrowIcon />
