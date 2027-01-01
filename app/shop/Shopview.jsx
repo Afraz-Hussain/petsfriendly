@@ -1,479 +1,701 @@
-
 "use client";
 
-import React, { useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import products from "../data/products.json";
+import { Figtree, Fraunces } from "next/font/google";
 import {
-  Search,
-  ShoppingBag,
-  PawPrint,
+  ArrowLeft,
+  ArrowRight,
   ArrowUpRight,
-  SlidersHorizontal,
   MessageCircle,
-  Heart,
+  PawPrint,
+  Search,
   X,
   Sparkles,
-  ShieldCheck,
-  Truck,
+  Heart,
 } from "lucide-react";
+import products from "../data/products.json";
 
-<section>
-  
-</section>
-const WHATSAPP_NUMBER = "+923014288772"; // Replace with actual business number
+const body = Figtree({ subsets: ["latin"], display: "swap" });
+const display = Fraunces({ subsets: ["latin"], display: "swap" });
 
-const categories = [
-  "All Products",
-  ...new Set(products.map((product) => product.category).filter(Boolean)),
-];
+const WHATSAPP = "923014288772";
+const PER_PAGE = 24;
+const ALL = "All products";
 
-function formatPrice(price) {
-  return `Rs. ${Number(price || 0).toLocaleString("en-PK")}`;
+const categories = Object.values(
+  products.reduce((list, p) => {
+    list[p.category] ??= { name: p.category, count: 0, image: p.image };
+    list[p.category].count += 1;
+    return list;
+  }, {})
+).sort((a, b) => b.count - a.count);
+
+const ALIAS = { accessories: "Toys & Accessories", birds: "Birds" };
+
+const categoryFromUrl = () => {
+  if (typeof window === "undefined") return ALL;
+  const wanted = new URLSearchParams(window.location.search).get("category");
+  const name = ALIAS[wanted] ?? wanted;
+  return categories.some((c) => c.name === name) ? name : ALL;
+};
+
+const rupees = (n) => `Rs ${Number(n || 0).toLocaleString("en-PK")}`;
+const wa = (text) => `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(text)}`;
+
+const order = (p, option) =>
+  wa(
+    [
+      "Hello PetsFriendly! I want to order:",
+      p.name,
+      option && `${p.optionName}: ${option.name}`,
+      !option && p.size && `Size: ${p.size}`,
+      `Price: ${!option && p.priceFrom ? "From " : ""}${rupees(option?.price ?? p.price)}`,
+    ]
+      .filter(Boolean)
+      .join("\n")
+  );
+
+const loaderFor = (src) => {
+  const param = src.includes("cdn.shopify.com")
+    ? "width"
+    : src.includes("images.pexels.com")
+    ? "w"
+    : null;
+  if (!param) return undefined;
+  return ({ src: url, width }) => {
+    const u = new URL(url);
+    u.searchParams.set(param, width);
+    return u.href;
+  };
+};
+
+const Photo = ({ src, alt, ...props }) => (
+  <Image src={src} alt={alt} loader={loaderFor(src)} fill {...props} />
+);
+
+const FOCUS =
+  "outline-none focus-visible:ring-2 focus-visible:ring-[#FF6D00] focus-visible:ring-offset-2 focus-visible:ring-offset-white";
+const ROUND = `grid size-11 shrink-0 cursor-pointer place-items-center rounded-full border border-[#10355C]/15 bg-white/80 backdrop-blur transition-all hover:border-[#10355C] hover:bg-[#10355C] hover:text-white ${FOCUS}`;
+const PILL = `inline-flex h-12 items-center justify-center gap-2 rounded-full px-7 text-sm font-semibold tracking-wide transition-all duration-300 ${FOCUS}`;
+const WRAP = "mx-auto max-w-7xl px-5 sm:px-8 lg:px-10";
+
+// motion: cards rise when they come on screen, an orange circle opens on hover
+const MOTION = `
+.pf-card{opacity:0;transform:translateY(44px) scale(.96)}
+.pf-card.in{opacity:1;transform:none;transition:opacity .7s ease var(--wait),transform .8s cubic-bezier(.2,.9,.25,1.1) var(--wait)}
+.pf-dark{clip-path:circle(0% at calc(100% - 2rem) calc(100% - 2rem));transition:clip-path .6s cubic-bezier(.6,0,.2,1)}
+.pf-view{opacity:0;transform:translateY(18px);transition:opacity .3s ease,transform .45s cubic-bezier(.2,1.3,.4,1)}
+@media (hover:hover){
+  .pf-photo:hover .pf-dark{clip-path:circle(150% at calc(100% - 2rem) calc(100% - 2rem))}
+  .pf-photo:hover .pf-view{opacity:1;transform:none;transition-delay:.18s}
+}
+.pf-photo:focus-visible .pf-dark{clip-path:circle(150% at calc(100% - 2rem) calc(100% - 2rem))}
+.pf-photo:focus-visible .pf-view{opacity:1;transform:none}
+.pf-dialog[open]{animation:pf-fade .3s ease}
+.pf-dialog[open]>div{animation:pf-pop .45s cubic-bezier(.2,1.15,.35,1)}
+@keyframes pf-fade{from{opacity:0}}
+@keyframes pf-pop{from{opacity:0;transform:translateY(36px) scale(.94)}}
+@media (prefers-reduced-motion:reduce){
+  .pf-card{opacity:1;transform:none}
+  .pf-card.in,.pf-dark,.pf-view{transition:none}
+  .pf-dialog[open],.pf-dialog[open]>div{animation:none}
+}
+`;
+
+function CategoryDoor({ name, count, image, active, onClick }) {
+  return (
+    <button
+      type="button"
+      aria-pressed={active}
+      onClick={onClick}
+      className={`group relative flex w-[7.5rem] shrink-0 cursor-pointer snap-start flex-col items-stretch justify-start text-center sm:w-36 ${FOCUS}`}
+    >
+      <span
+        className={`relative block overflow-hidden rounded-[2rem] border-2 p-1.5 transition-all duration-500 ${
+          active
+            ? "border-[#FF6D00] bg-[#FF6D00]/10 shadow-[0_12px_40px_-12px_rgba(255,109,0,0.45)]"
+            : "border-transparent bg-white/60 group-hover:border-[#10355C]/20 group-hover:bg-white group-hover:shadow-[0_16px_40px_-16px_rgba(16,53,92,0.25)]"
+        }`}
+      >
+        <span className="relative block aspect-[3/4] overflow-hidden rounded-[1.6rem] bg-white">
+          {image ? (
+            <Photo
+              src={image}
+              alt=""
+              sizes="160px"
+              className="object-contain p-3 transition-transform duration-700 group-hover:scale-110 motion-reduce:transform-none"
+            />
+          ) : (
+            <span className="grid h-full place-items-center bg-gradient-to-br from-[#10355C] to-[#1a4a7a] text-white">
+              <PawPrint className="size-9" strokeWidth={1.25} />
+            </span>
+          )}
+        </span>
+      </span>
+      <span
+        className={`${display.className} mt-3.5 block text-[0.95rem] leading-tight tracking-tight sm:text-base ${
+          active ? "text-[#B84A00]" : "text-[#10355C]"
+        }`}
+      >
+        {name}
+      </span>
+      <span className="mt-0.5 block text-[11px] font-medium tracking-wide text-[#52637A]">
+        {count} items
+      </span>
+    </button>
+  );
 }
 
-function getWhatsAppLink(product) {
-  const message = `Hello PetsFriendly! I would like to order:
+function ProductCard({ product: p, index, onOpen }) {
+  const cardRef = useRef(null);
+  const [inView, setInView] = useState(false);
 
-Product: ${product.name}
-Price: ${formatPrice(product.price)}
+  // play the entrance once, when the card is first seen
+  useEffect(() => {
+    const watch = new IntersectionObserver(
+      ([entry]) => {
+        if (!entry.isIntersecting) return;
+        setInView(true);
+        watch.disconnect();
+      },
+      { threshold: 0.1 }
+    );
+    watch.observe(cardRef.current);
+    return () => watch.disconnect();
+  }, []);
 
-Please share more details about availability and delivery.`;
-
-  return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
-}
-
-function ProductCard({ product }) {
-  const [liked, setLiked] = useState(false);
+  const second = p.images?.[1];
+  const note = p.options
+    ? `${p.options.length} ${p.optionName.toLowerCase()}s`
+    : p.size;
 
   return (
-    <article className="group overflow-hidden rounded-[24px] border border-[#EEE8DE] bg-white transition-all duration-300 hover:-translate-y-1 hover:border-[#E28220]/40 hover:shadow-[0_18px_45px_rgba(30,41,59,0.09)]">
-      {/* Product Image */}
-      <div className="relative aspect-[4/3] overflow-hidden bg-[#F7F3EE]">
-        {product.image ? (
-          <Image
-            src={product.image}
-            alt={product.name}
-            fill
-            sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
-            className="object-cover transition-transform duration-700 group-hover:scale-105"
-          />
-        ) : (
-          <div className="flex h-full items-center justify-center text-[#C8BBA8]">
-            <PawPrint size={48} />
-          </div>
-        )}
-
-        {product.featured && (
-          <span className="absolute left-4 top-4 rounded-full bg-[#E28220] px-3 py-1.5 text-[10px] font-bold uppercase tracking-wider text-white shadow-md">
-            Featured
-          </span>
-        )}
-
-        <button
-          type="button"
-          onClick={() => setLiked(!liked)}
-          aria-label={liked ? "Remove from favourites" : "Add to favourites"}
-          className={`absolute right-4 top-4 flex h-10 w-10 items-center justify-center rounded-full bg-white/90 shadow-sm backdrop-blur transition ${
-            liked
-              ? "text-red-500"
-              : "text-[#1E293B] hover:text-red-500"
+    <li
+      ref={cardRef}
+      style={{ "--wait": `${(index % 4) * 90}ms` }}
+      className={`pf-card group flex flex-col ${inView ? "in" : ""}`}
+    >
+      <button
+        type="button"
+        onClick={onOpen}
+        aria-label={`Open ${p.name}`}
+        className={`pf-photo relative aspect-[4/5] w-full cursor-pointer overflow-hidden rounded-[1.75rem] bg-white transition-all duration-500 group-hover:shadow-[0_24px_50px_-20px_rgba(16,53,92,0.2)] sm:rounded-[2.25rem] ${FOCUS}`}
+      >
+        <Photo
+          src={p.image}
+          alt={p.name}
+          sizes="(max-width:767px) 50vw, 300px"
+          className={`object-contain p-5 mix-blend-multiply transition duration-700 motion-reduce:transition-none sm:p-7 ${
+            second ? "group-hover:opacity-0" : "group-hover:scale-[1.06]"
           }`}
-        >
-          <Heart size={18} fill={liked ? "currentColor" : "none"} />
-        </button>
+        />
+        {second && (
+          <Photo
+            src={second}
+            alt=""
+            sizes="(max-width:767px) 50vw, 300px"
+            className="object-contain p-5 opacity-0 mix-blend-multiply transition duration-700 group-hover:opacity-100 sm:p-7"
+          />
+        )}
+        {/* orange effect on hover */}
+        <span aria-hidden="true" className="pf-dark absolute inset-0 grid place-items-center bg-[#FF6D00]/75">
+          <span className="pf-view flex items-center gap-2 rounded-full bg-[#0B1F35] px-5 py-2.5 text-sm font-semibold text-white">
+            View product <ArrowUpRight className="size-4" />
+          </span>
+        </span>
+      </button>
 
-        <div className="absolute inset-x-0 bottom-0 translate-y-full bg-gradient-to-t from-black/40 to-transparent p-4 transition-transform duration-300 group-hover:translate-y-0">
+      <div className="mt-4 flex flex-1 flex-col px-0.5">
+        <h3
+          title={p.name}
+          className="line-clamp-2 text-[0.9rem] font-medium leading-snug tracking-tight text-[#10355C] sm:text-[0.95rem]"
+        >
+          {p.name}
+        </h3>
+        {note && (
+          <p className="mt-1 text-[11px] font-medium tracking-wide text-[#52637A]">
+            {note}
+          </p>
+        )}
+        <div className="mt-auto flex items-end justify-between gap-2 pt-3">
+          <p className={`${display.className} text-lg tracking-tight text-[#10355C] sm:text-xl`}>
+            {p.priceFrom && (
+              <span className="mr-1 text-[11px] font-medium uppercase tracking-wider text-[#52637A]">
+                From
+              </span>
+            )}
+            {rupees(p.price)}
+          </p>
+          <button
+            type="button"
+            onClick={onOpen}
+            aria-label={`Order ${p.name}`}
+            className={`grid size-10 shrink-0 cursor-pointer place-items-center rounded-full bg-[#10355C] text-white transition-all duration-300 hover:scale-105 hover:bg-[#FF6D00] ${FOCUS}`}
+          >
+            <ArrowUpRight className="size-4" />
+          </button>
+        </div>
+      </div>
+    </li>
+  );
+}
+
+function ProductDialog({ product: p, onClose }) {
+  const ref = useRef(null);
+  const [option, setOption] = useState(p.options?.[0] ?? null);
+  const pictures = p.images ?? [p.image];
+  const [main, setMain] = useState(pictures[0]);
+  const close = () => ref.current?.close();
+
+  useEffect(() => {
+    if (!ref.current?.open) ref.current?.showModal();
+    const previous = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    return () => {
+      document.body.style.overflow = previous;
+    };
+  }, []);
+
+  return (
+    <dialog
+      ref={ref}
+      aria-labelledby="product-name"
+      onClose={onClose}
+      onClick={(e) => e.target === e.currentTarget && close()}
+      className="pf-dialog fixed inset-0 m-0 flex h-dvh max-h-none w-full max-w-none items-center justify-center border-0 bg-[#0B1F35]/70 p-3 text-[#10355C] backdrop-blur-md sm:p-6"
+    >
+      <div className="relative grid max-h-[min(92dvh,880px)] w-full max-w-5xl grid-cols-[minmax(0,1fr)] grid-rows-[auto_minmax(0,1fr)] overflow-hidden rounded-[2rem] bg-white shadow-2xl md:grid-cols-2 md:grid-rows-[minmax(0,1fr)]">
+        <div className="relative bg-[#F4F7FB] p-5 pt-14 md:p-8 md:pt-10">
+          <div className="relative h-[min(32dvh,380px)] md:h-[min(520px,68dvh)]">
+            <Photo
+              src={main}
+              alt={p.name}
+              sizes="(max-width:767px) 100vw, 500px"
+              className="object-contain mix-blend-multiply"
+            />
+          </div>
+          {pictures.length > 1 && (
+            <div className="mt-5 flex gap-2.5 overflow-x-auto pb-1">
+              {pictures.map((src, i) => (
+                <button
+                  key={src}
+                  type="button"
+                  onClick={() => setMain(src)}
+                  aria-label={`Show picture ${i + 1}`}
+                  aria-pressed={src === main}
+                  className={`relative size-[4.25rem] shrink-0 cursor-pointer overflow-hidden rounded-2xl border-2 bg-white transition-all ${FOCUS} ${
+                    src === main
+                      ? "border-[#FF6D00] shadow-md"
+                      : "border-transparent hover:border-[#10355C]/25"
+                  }`}
+                >
+                  <Photo src={src} alt="" sizes="68px" className="object-contain p-1.5" />
+                </button>
+              ))}
+            </div>
+          )}
+        </div>
+
+        <div className="flex flex-col overflow-y-auto p-6 md:p-10 md:pt-12">
+          <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-[#52637A]">
+            {p.category}
+          </p>
+          <h2
+            id="product-name"
+            className={`${display.className} mt-2 text-2xl leading-tight tracking-tight md:text-[1.85rem]`}
+          >
+            {p.name}
+          </h2>
+
+          <p
+            aria-live="polite"
+            className={`${display.className} mt-5 text-3xl tracking-tight md:text-4xl`}
+          >
+            {!option && p.priceFrom && (
+              <span className="mr-2 text-base font-medium text-[#52637A]">
+                From
+              </span>
+            )}
+            {rupees(option?.price ?? p.price)}
+          </p>
+
+          {p.options && (
+            <fieldset className="mt-7">
+              <legend className="text-sm font-semibold tracking-wide">
+                {p.optionName}
+              </legend>
+              <div className="mt-3 flex flex-wrap gap-2">
+                {p.options.map((o) => (
+                  <button
+                    key={o.name}
+                    type="button"
+                    aria-pressed={o === option}
+                    onClick={() => setOption(o)}
+                    className={`min-h-11 cursor-pointer rounded-full border px-5 text-sm font-semibold transition-all ${FOCUS} ${
+                      o === option
+                        ? "border-[#10355C] bg-[#10355C] text-white shadow-sm"
+                        : "border-[#10355C]/15 hover:border-[#10355C]/40"
+                    }`}
+                  >
+                    {o.name}
+                  </button>
+                ))}
+              </div>
+            </fieldset>
+          )}
+
+          {!p.options && p.size && (
+            <p className="mt-5 text-sm">
+              <span className="font-semibold">Size:</span> {p.size}
+            </p>
+          )}
+
+          {!p.options && p.priceFrom && (
+            <p className="mt-4 text-sm leading-relaxed text-[#52637A]">
+              Price varies by size or type. Message us on WhatsApp for the exact amount.
+            </p>
+          )}
+
+          {p.description && (
+            <p className="mt-5 text-[0.95rem] leading-relaxed text-[#5A6B7E]">
+              {p.description}
+            </p>
+          )}
+
           <a
-            href={getWhatsAppLink(product)}
+            href={order(p, option)}
             target="_blank"
             rel="noopener noreferrer"
-            className="flex w-full items-center justify-center gap-2 rounded-xl bg-white px-4 py-3 text-sm font-bold text-[#033C72] transition hover:bg-[#E28220] hover:text-white"
+            className={`${PILL} mt-8 w-full shrink-0 bg-[#FF6D00] text-[#0B1F35] shadow-[0_12px_30px_-10px_rgba(255,109,0,0.55)] hover:bg-[#10355C] hover:text-white hover:shadow-[0_12px_30px_-10px_rgba(16,53,92,0.4)] sm:w-auto`}
           >
-            <MessageCircle size={17} />
+            <MessageCircle className="size-4.5" />
             Order on WhatsApp
           </a>
         </div>
+
+        <button
+          type="button"
+          onClick={close}
+          aria-label="Close"
+          className={`${ROUND} absolute right-3 top-3 z-10 bg-white shadow-md`}
+        >
+          <X className="size-4.5" />
+        </button>
       </div>
-
-      {/* Product Information */}
-      <div className="p-5">
-        {product.category && (
-          <p className="mb-2 text-[10px] font-bold uppercase tracking-[0.16em] text-[#E28220]">
-            {product.category}
-          </p>
-        )}
-
-        <h3 className="line-clamp-1 text-base font-bold text-[#1E293B] transition-colors group-hover:text-[#033C72]">
-          {product.name}
-        </h3>
-
-        {product.description && (
-          <p className="mt-2 line-clamp-2 min-h-[40px] text-xs leading-5 text-gray-500">
-            {product.description}
-          </p>
-        )}
-
-        <div className="mt-5 flex items-center justify-between gap-3 border-t border-[#F0ECE5] pt-4">
-          <div>
-            <p className="text-[10px] font-medium uppercase tracking-wider text-gray-400">
-              Price
-            </p>
-            <p className="mt-1 text-lg font-extrabold text-[#033C72]">
-              {formatPrice(product.price)}
-            </p>
-          </div>
-
-          <a
-            href={getWhatsAppLink(product)}
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label={`Order ${product.name} on WhatsApp`}
-            className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#F7F3EE] text-[#033C72] transition hover:bg-[#E28220] hover:text-white"
-          >
-            <ArrowUpRight size={20} />
-          </a>
-        </div>
-      </div>
-    </article>
+    </dialog>
   );
 }
 
 export default function Shop() {
   const [search, setSearch] = useState("");
-  const [activeCategory, setActiveCategory] = useState("All Products");
+  const [category, setCategory] = useState(ALL);
   const [sortBy, setSortBy] = useState("featured");
+  const [limit, setLimit] = useState(PER_PAGE);
+  const [open, setOpen] = useState(null);
+  const railRef = useRef(null);
+  const listRef = useRef(null);
 
-  const filteredProducts = useMemo(() => {
-    let result = [...products];
+  useEffect(() => {
+    setCategory(categoryFromUrl());
+  }, []);
 
-    if (activeCategory !== "All Products") {
-      result = result.filter(
-        (product) => product.category === activeCategory
+  const found = useMemo(() => {
+    const words = search.toLowerCase().split(/\s+/).filter(Boolean);
+    const list = products.filter((p) => {
+      const text = `${p.name} ${p.category}`.toLowerCase();
+      return (
+        (category === ALL || p.category === category) &&
+        words.every((w) => text.includes(w))
       );
-    }
+    });
+    if (sortBy === "low-high") list.sort((a, b) => a.price - b.price);
+    else if (sortBy === "high-low") list.sort((a, b) => b.price - a.price);
+    else if (sortBy === "name") list.sort((a, b) => a.name.localeCompare(b.name));
+    else list.sort((a, b) => Number(b.featured) - Number(a.featured));
+    return list;
+  }, [search, category, sortBy]);
 
-    if (search.trim()) {
-      const query = search.toLowerCase();
+  const pick = (name) => {
+    setCategory(name);
+    setLimit(PER_PAGE);
+    window.history.replaceState(
+      null,
+      "",
+      name === ALL ? "/shop" : `/shop?category=${encodeURIComponent(name)}`
+    );
+  };
 
-      result = result.filter((product) =>
-        [
-          product.name,
-          product.category,
-          product.description,
-        ]
-          .filter(Boolean)
-          .some((value) => value.toLowerCase().includes(query))
-      );
-    }
-
-    if (sortBy === "low-high") {
-      result.sort((a, b) => Number(a.price) - Number(b.price));
-    } else if (sortBy === "high-low") {
-      result.sort((a, b) => Number(b.price) - Number(a.price));
-    } else if (sortBy === "name") {
-      result.sort((a, b) => a.name.localeCompare(b.name));
-    } else {
-      result.sort(
-        (a, b) => Number(Boolean(b.featured)) - Number(Boolean(a.featured))
-      );
-    }
-
-    return result;
-  }, [search, activeCategory, sortBy]);
+  const slide = (d) =>
+    railRef.current?.scrollBy({
+      left: d * railRef.current.clientWidth * 0.75,
+      behavior: "smooth",
+    });
 
   return (
-    <main className="min-h-screen bg-[#FFFCF7]">
-      {/* HERO */}
-      <section className="relative overflow-hidden bg-[#071B2D]">
-        <div className="absolute inset-0 bg-[url('/imgs/cat_and_dog.jpg')] bg-cover bg-center opacity-20" />
-        <div className="absolute inset-0 bg-gradient-to-r from-[#071B2D] via-[#071B2D]/90 to-[#071B2D]/50" />
+    <div className={`${body.className} min-h-screen bg-[#E6ECF3] pb-24 text-[#10355C]`}>
+      <style>{MOTION}</style>
+      <section className="relative overflow-hidden bg-[#0B1F35] text-white">
+        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,_rgba(255,109,0,0.12)_0%,_transparent_55%)]" />
+        <div className="pointer-events-none absolute -left-32 top-1/3 h-72 w-72 rounded-full bg-[#FF6D00]/10 blur-3xl" />
 
-        <div className="relative mx-auto grid max-w-7xl items-center gap-12 px-6 py-20 md:grid-cols-2 md:py-28">
-          <div>
-            <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/10 px-4 py-2 text-xs font-semibold tracking-wide text-orange-300">
-              <Sparkles size={15} />
-              THE PETSFRIENDLY COLLECTION
+        <div className={`${WRAP} relative grid items-end gap-12 pt-16 md:grid-cols-[1.15fr_1fr] md:gap-16 md:pt-24 lg:pt-28`}>
+          <div className="md:self-center md:pb-24">
+            <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-3.5 py-1.5 text-[11px] font-semibold uppercase tracking-[0.16em] text-white/70">
+              <Sparkles className="size-3.5 text-[#FF6D00]" />
+              Premium pet care · Lahore
             </div>
 
-            <h1 className="max-w-xl text-4xl font-extrabold leading-[1.15] tracking-tight text-white md:text-6xl">
-              Everything Your
-              <span className="block text-[#E28220]">
-                Pet Deserves.
-              </span>
+            <h1
+              className={`${display.className} text-balance text-[2.75rem] font-light leading-[1.05] tracking-tight sm:text-6xl lg:text-[4.5rem]`}
+            >
+              Everything your pet{" "}
+              <span className="text-[#FF6D00]">deserves</span>
             </h1>
 
-            <p className="mt-6 max-w-lg text-sm leading-8 text-gray-300 md:text-base">
-              Explore quality pet food, accessories, health essentials,
-              and everyday favourites — carefully selected for your
-              beloved companions.
+            <p className="mt-6 max-w-md text-[1.05rem] leading-relaxed text-white/65">
+              {products.length}+ carefully chosen products for cats, dogs and birds.
+              Find what you need, then order in one tap on WhatsApp.
             </p>
 
-            <a
-              href="#products"
-              className="mt-8 inline-flex items-center gap-3 rounded-xl bg-[#E28220] px-7 py-4 text-sm font-bold text-white transition hover:-translate-y-1 hover:bg-white hover:text-[#033C72]"
+            <form
+              role="search"
+              onSubmit={(e) => {
+                e.preventDefault();
+                listRef.current?.scrollIntoView({ behavior: "smooth" });
+              }}
+              className="mt-9 flex h-14 max-w-md items-center rounded-full border border-white/10 bg-white/95 pl-5 pr-1.5 shadow-[0_20px_50px_-20px_rgba(0,0,0,0.4)] transition focus-within:ring-4 focus-within:ring-[#FF6D00]/40"
             >
-              Explore Products
-              <ArrowUpRight size={18} />
-            </a>
-
-            <div className="mt-10 flex flex-wrap gap-7 border-t border-white/15 pt-7">
-              <div>
-                <p className="text-2xl font-extrabold text-white">
-                  Quality
-                </p>
-                <p className="mt-1 text-xs text-gray-400">
-                  Selected Products
-                </p>
-              </div>
-              <div>
-                <p className="text-2xl font-extrabold text-white">
-                  Easy
-                </p>
-                <p className="mt-1 text-xs text-gray-400">
-                  WhatsApp Ordering
-                </p>
-              </div>
-              <div>
-                <p className="text-2xl font-extrabold text-white">
-                  Care
-                </p>
-                <p className="mt-1 text-xs text-gray-400">
-                  For Every Companion
-                </p>
-              </div>
-            </div>
+              <label htmlFor="shop-search" className="sr-only">
+                Search products
+              </label>
+              <Search className="mr-2.5 size-4.5 shrink-0 text-[#52637A]" />
+              <input
+                id="shop-search"
+                type="search"
+                value={search}
+                onChange={(e) => {
+                  setSearch(e.target.value);
+                  setLimit(PER_PAGE);
+                }}
+                placeholder="Search food, litter, toys…"
+                className="h-full w-full min-w-0 bg-transparent text-[0.95rem] text-[#10355C] outline-none placeholder:text-[#9AA8B8]"
+              />
+              <button
+                type="submit"
+                aria-label="Show results"
+                className={`grid size-11 shrink-0 cursor-pointer place-items-center rounded-full bg-[#FF6D00] text-[#0B1F35] transition hover:bg-[#10355C] hover:text-white ${FOCUS}`}
+              >
+                <ArrowRight className="size-4.5" />
+              </button>
+            </form>
           </div>
 
-          <div className="relative mx-auto w-full max-w-lg">
-            <div className="absolute -inset-5 rounded-[40px] bg-[#E28220]/20 blur-3xl" />
-
-            <div className="relative overflow-hidden rounded-[32px] border border-white/15 bg-white/10 p-3 shadow-2xl backdrop-blur-sm">
-              <div className="relative aspect-[5/4] overflow-hidden rounded-[24px]">
+          <div className="relative mx-auto w-full max-w-[400px]">
+            <div className="absolute -inset-4 rounded-[3rem] bg-gradient-to-br from-[#FF6D00]/20 to-transparent blur-2xl" />
+            <div className="relative overflow-hidden rounded-t-[3.5rem] rounded-b-3xl border border-white/10 bg-white/5 p-3 pb-0 shadow-2xl">
+              <div className="relative aspect-[4/5] overflow-hidden rounded-t-[3rem] rounded-b-2xl">
                 <Image
                   src="/imgs/cat_and_dog.jpg"
-                  alt="PetsFriendly pet care collection"
+                  alt="Cat and dog together"
                   fill
                   priority
-                  sizes="(max-width: 768px) 100vw, 45vw"
+                  sizes="(max-width:767px) 90vw, 400px"
                   className="object-cover"
                 />
               </div>
-
-              <div className="flex items-center justify-between gap-3 p-4">
-                <div>
-                  <p className="font-bold text-white">
-                    Made for Happy Pets
-                  </p>
-                  <p className="mt-1 text-xs text-gray-300">
-                    Shop with care. Love without limits.
-                  </p>
-                </div>
-                <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-[#E28220] text-white">
-                  <PawPrint size={23} />
-                </div>
-              </div>
             </div>
           </div>
         </div>
       </section>
 
-      {/* BENEFITS */}
-      <section className="border-b border-[#EEE8DE] bg-white">
-        <div className="mx-auto grid max-w-7xl gap-6 px-6 py-7 sm:grid-cols-3">
-          <div className="flex items-center gap-4">
-            <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#F7F3EE] text-[#E28220]">
-              <ShieldCheck size={22} />
-            </div>
-            <div>
-              <h3 className="text-sm font-bold text-[#1E293B]">
-                Carefully Selected
-              </h3>
-              <p className="mt-1 text-xs text-gray-500">
-                Quality-focused pet essentials
-              </p>
-            </div>
-          </div>
-
-          <div className="flex items-center gap-4">
-            <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#F7F3EE] text-[#E28220]">
-              <MessageCircle size={22} />
-            </div>
-            <div>
-              <h3 className="text-sm font-bold text-[#1E293B]">
-                Direct WhatsApp Orders
-              </h3>
-              <p className="mt-1 text-xs text-gray-500">
-                Talk to us before ordering
-              </p>
-            </div>
-          </div>
-
-          <div className="flex items-center gap-4">
-            <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#F7F3EE] text-[#E28220]">
-              <Truck size={22} />
-            </div>
-            <div>
-              <h3 className="text-sm font-bold text-[#1E293B]">
-                Delivery Information
-              </h3>
-              <p className="mt-1 text-xs text-gray-500">
-                Contact us for delivery options
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* PRODUCTS */}
-      <section id="products" className="mx-auto max-w-7xl px-5 py-16 md:px-6 md:py-24">
-        <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
+      <section aria-labelledby="categories" className="pt-16 sm:pt-20">
+        <div className={`${WRAP} flex items-end justify-between gap-4`}>
           <div>
-            <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#E28220]">
-              FIND THEIR FAVOURITES
-            </span>
-            <h2 className="mt-3 text-3xl font-extrabold tracking-tight text-[#033C72] md:text-4xl">
-              Explore Our Shop
+            <p className="mb-1.5 text-[11px] font-semibold uppercase tracking-[0.18em] text-[#52637A]">
+              Browse
+            </p>
+            <h2
+              id="categories"
+              className={`${display.className} text-3xl font-light tracking-tight sm:text-4xl`}
+            >
+              Choose a category
             </h2>
-            <p className="mt-3 max-w-xl text-sm leading-7 text-gray-500">
-              From everyday nutrition to special treats, discover
-              products made to keep your pets happy and healthy.
+          </div>
+          <div className="hidden gap-2 sm:flex">
+            <button
+              type="button"
+              aria-label="Previous categories"
+              onClick={() => slide(-1)}
+              className={ROUND}
+            >
+              <ArrowLeft className="size-4.5" />
+            </button>
+            <button
+              type="button"
+              aria-label="More categories"
+              onClick={() => slide(1)}
+              className={ROUND}
+            >
+              <ArrowRight className="size-4.5" />
+            </button>
+          </div>
+        </div>
+
+        <div
+          ref={railRef}
+          className={`${WRAP} mt-8 flex snap-x scroll-px-5 gap-4 overflow-x-auto pb-2 [scrollbar-width:none] sm:scroll-px-8 sm:gap-5`}
+        >
+          <CategoryDoor
+            name={ALL}
+            count={products.length}
+            active={category === ALL}
+            onClick={() => pick(ALL)}
+          />
+          {categories.map((c) => (
+            <CategoryDoor
+              key={c.name}
+              {...c}
+              active={category === c.name}
+              onClick={() => pick(c.name)}
+            />
+          ))}
+        </div>
+      </section>
+
+      <section
+        ref={listRef}
+        id="products"
+        aria-labelledby="product-list"
+        className={`${WRAP} scroll-mt-24 pt-16 sm:pt-20`}
+      >
+        <div className="flex flex-wrap items-end justify-between gap-5 border-b border-[#10355C]/8 pb-6">
+          <div>
+            <h2
+              id="product-list"
+              className={`${display.className} text-2xl font-light tracking-tight sm:text-3xl`}
+            >
+              {category}
+            </h2>
+            <p
+              aria-live="polite"
+              className="mt-1.5 text-sm text-[#52637A]"
+            >
+              {found.length} {found.length === 1 ? "product" : "products"}
+              {search && ` for “${search}”`}
             </p>
           </div>
 
-          <p className="text-sm font-medium text-gray-500">
-            <span className="font-bold text-[#033C72]">
-              {filteredProducts.length}
-            </span>{" "}
-            Products Available
-          </p>
-        </div>
-
-        {/* Search and Sort */}
-        <div className="mt-10 flex flex-col gap-4 lg:flex-row">
-          <div className="relative flex-1">
-            <Search
-              size={19}
-              className="absolute left-4 top-1/2 -translate-y-1/2 text-gray-400"
-            />
-            <input
-              type="text"
-              value={search}
-              onChange={(e) => setSearch(e.target.value)}
-              placeholder="Search food, accessories, products..."
-              className="w-full rounded-xl border border-[#EAE4DA] bg-white py-4 pl-12 pr-11 text-sm text-[#1E293B] outline-none transition placeholder:text-gray-400 focus:border-[#E28220] focus:ring-2 focus:ring-[#E28220]/10"
-            />
-
-            {search && (
-              <button
-                type="button"
-                onClick={() => setSearch("")}
-                aria-label="Clear search"
-                className="absolute right-4 top-1/2 -translate-y-1/2 text-gray-400 hover:text-[#033C72]"
-              >
-                <X size={18} />
-              </button>
-            )}
-          </div>
-
-          <div className="relative lg:w-64">
-            <SlidersHorizontal
-              size={17}
-              className="pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 text-[#E28220]"
-            />
+          <label className="flex items-center gap-2.5 text-sm font-medium text-[#5A6B7E]">
+            Sort by
             <select
               value={sortBy}
               onChange={(e) => setSortBy(e.target.value)}
-              className="w-full appearance-none rounded-xl border border-[#EAE4DA] bg-white py-4 pl-11 pr-10 text-sm font-medium text-[#1E293B] outline-none focus:border-[#E28220]"
+              className={`h-10 cursor-pointer rounded-full border border-[#10355C]/12 bg-white px-4 text-sm font-medium text-[#10355C] transition hover:border-[#10355C]/25 ${FOCUS}`}
             >
-              <option value="featured">Featured First</option>
-              <option value="low-high">Price: Low to High</option>
-              <option value="high-low">Price: High to Low</option>
+              <option value="featured">Featured first</option>
+              <option value="low-high">Price: low to high</option>
+              <option value="high-low">Price: high to low</option>
               <option value="name">Name: A to Z</option>
             </select>
-          </div>
+          </label>
         </div>
 
-        {/* Category Filters */}
-        <div className="mt-7 flex gap-2 overflow-x-auto pb-3">
-          {categories.map((category) => (
-            <button
-              key={category}
-              type="button"
-              onClick={() => setActiveCategory(category)}
-              className={`shrink-0 rounded-full px-5 py-3 text-xs font-bold transition ${
-                activeCategory === category
-                  ? "bg-[#033C72] text-white shadow-md"
-                  : "border border-[#EAE4DA] bg-white text-gray-600 hover:border-[#E28220] hover:text-[#E28220]"
-              }`}
-            >
-              {category}
-            </button>
-          ))}
-        </div>
-
-        {/* Product Grid */}
-        {filteredProducts.length > 0 ? (
-          <div className="mt-7 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
-            {filteredProducts.map((product) => (
-              <ProductCard key={product.id || product.name} product={product} />
+        {found.length > 0 ? (
+          <ul className="mt-10 grid grid-cols-2 gap-x-4 gap-y-10 sm:gap-x-6 sm:gap-y-12 md:grid-cols-3 lg:grid-cols-4">
+            {found.slice(0, limit).map((p, index) => (
+              <ProductCard
+                key={p.id}
+                product={p}
+                index={index}
+                onOpen={() => setOpen(p)}
+              />
             ))}
-          </div>
+          </ul>
         ) : (
-          <div className="mt-8 rounded-3xl border border-dashed border-[#DED5C8] bg-white px-6 py-20 text-center">
-            <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-2xl bg-[#F7F3EE] text-[#E28220]">
-              <Search size={28} />
+          <div className="flex flex-col items-center py-24 text-center">
+            <div className="mb-5 grid size-16 place-items-center rounded-full bg-[#F4F7FB]">
+              <PawPrint className="size-7 text-[#52637A]" strokeWidth={1.5} />
             </div>
-            <h3 className="mt-5 text-xl font-bold text-[#033C72]">
-              No Products Found
-            </h3>
-            <p className="mt-2 text-sm text-gray-500">
-              Try another search or select a different category.
+            <p className={`${display.className} text-2xl tracking-tight`}>
+              No products found
+            </p>
+            <p className="mt-2 max-w-xs text-sm text-[#52637A]">
+              Try a shorter word or browse all categories.
             </p>
             <button
               type="button"
               onClick={() => {
                 setSearch("");
-                setActiveCategory("All Products");
+                pick(ALL);
               }}
-              className="mt-6 rounded-xl bg-[#033C72] px-6 py-3 text-sm font-bold text-white transition hover:bg-[#E28220]"
+              className={`${PILL} mt-7 bg-[#10355C] text-white hover:bg-[#FF6D00]`}
             >
-              Clear Filters
+              Show all products
             </button>
+          </div>
+        )}
+
+        {found.length > limit && (
+          <div className="mt-16 text-center">
+            <button
+              type="button"
+              onClick={() => setLimit(limit + PER_PAGE)}
+              className={`${PILL} cursor-pointer border border-[#10355C]/20 bg-white hover:border-[#10355C] hover:bg-[#10355C] hover:text-white`}
+            >
+              Show more products
+            </button>
+            <p className="mt-3.5 text-xs font-medium tracking-wide text-[#52637A]">
+              Showing {Math.min(limit, found.length)} of {found.length}
+            </p>
           </div>
         )}
       </section>
 
-      {/* BOTTOM CTA */}
-      <section className="px-5 pb-20 md:px-6">
-        <div className="relative mx-auto max-w-7xl overflow-hidden rounded-[30px] bg-[#071B2D] px-7 py-14 md:px-14 md:py-16">
-          <div className="absolute -right-20 -top-28 h-80 w-80 rounded-full bg-[#E28220]/20 blur-3xl" />
-
-          <div className="relative flex flex-col items-start justify-between gap-8 md:flex-row md:items-center">
-            <div className="max-w-xl">
-              <span className="text-xs font-bold uppercase tracking-[0.2em] text-orange-300">
-                NEED A LITTLE HELP?
-              </span>
-              <h2 className="mt-3 text-3xl font-extrabold text-white md:text-4xl">
-                Not Sure What Your Pet Needs?
-              </h2>
-              <p className="mt-4 text-sm leading-7 text-gray-300">
-                Talk to our team and get help choosing suitable
-                products for your beloved companion.
-              </p>
-            </div>
-
+      <section className="mx-5 mt-20 overflow-hidden rounded-[2.5rem] bg-gradient-to-br from-[#FF6D00] to-[#FF8A33] px-6 py-14 text-center text-[#0B1F35] sm:mx-8 sm:rounded-[3rem] sm:py-20 lg:mx-auto lg:max-w-5xl">
+        <div className="mx-auto max-w-xl">
+          <div className="mb-5 inline-flex items-center gap-2 rounded-full bg-black/10 px-3.5 py-1 text-[11px] font-semibold uppercase tracking-[0.14em]">
+            <Heart className="size-3.5" />
+            Need a hand?
+          </div>
+          <h2
+            className={`${display.className} text-balance text-3xl font-light tracking-tight sm:text-5xl`}
+          >
+            Not sure what your pet needs?
+          </h2>
+          <p className="mx-auto mt-4 max-w-sm text-[1.05rem] leading-relaxed text-[#0B1F35]/75">
+            Tell us about your pet or book a visit with our vet. We’re happy to help.
+          </p>
+          <div className="mt-9 flex flex-wrap justify-center gap-3">
+            <a
+              href={wa(
+                "Hello PetsFriendly! I need help choosing a product.\nMy pet:\nAge:"
+              )}
+              target="_blank"
+              rel="noopener noreferrer"
+              className={`${PILL} bg-[#0B1F35] text-white shadow-lg hover:bg-white hover:text-[#0B1F35]`}
+            >
+              <MessageCircle className="size-4.5" />
+              Ask on WhatsApp
+            </a>
             <Link
               href="/booking"
-              className="inline-flex shrink-0 items-center gap-3 rounded-xl bg-[#E28220] px-7 py-4 text-sm font-bold text-white transition hover:bg-white hover:text-[#033C72]"
+              className={`${PILL} border border-[#0B1F35]/25 bg-transparent hover:bg-white/90`}
             >
-              Book a Vet
-              <ArrowUpRight size={18} />
+              Book a vet
             </Link>
           </div>
         </div>
       </section>
-    </main>
+
+      {open && (
+        <ProductDialog
+          key={open.id}
+          product={open}
+          onClose={() => setOpen(null)}
+        />
+      )}
+    </div>
   );
 }

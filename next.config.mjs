@@ -1,4 +1,3 @@
-
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   experimental: {
@@ -9,28 +8,14 @@ const nextConfig = {
   partialPrefetching: true,
   reactCompiler: true,
 
- images: {
-  remotePatterns: [
-    {
-      protocol: "https",
-      hostname: "m.media-amazon.com",
-      pathname: "/images/**",
-    },
-    {
-      protocol: "https",
-      hostname: "cdn01.pharmeasy.in",
-      pathname: "/dam/**",
-    },
-    {
-      protocol: "https",
-      hostname: "images.pexels.com",
-      pathname: "/photos/**",
-    },
-  ],
-   remotePatterns: [
+  images: {
+    remotePatterns: [
+      { protocol: "https", hostname: "cdn.shopify.com" },
+      { protocol: "https", hostname: "images.pexels.com" },
+      { protocol: "https", hostname: "images.unsplash.com" },
       { protocol: "https", hostname: "alibirdcage.pk", pathname: "/wp-content/uploads/**" },
     ],
-},
+  },
 
   turbopack: {
     rules: {

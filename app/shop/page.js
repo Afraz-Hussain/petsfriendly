@@ -1,7 +1,7 @@
 
 import Shop from "./Shopview";
 
-const siteUrl = "https://petsfriendly.pk";
+const siteUrl = "https://petsfriendly.vercel.app";
 
 export const metadata = {
   metadataBase: new URL(siteUrl),

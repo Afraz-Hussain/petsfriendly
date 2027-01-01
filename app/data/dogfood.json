@@ -1,0 +1,282 @@
+[
+  {
+    "id": 1,
+    "name": "PROCAN Adult Dog Food",
+    "price": 2300,
+    "image": "https://cdn.shopify.com/s/files/1/0714/0812/4117/files/Procan-Adult-Dog-Food.jpg?v=1728814019",
+    "priceFrom": true
+  },
+  {
+    "id": 2,
+    "name": "PROCAN Puppy Food",
+    "price": 2500,
+    "image": "https://cdn.shopify.com/s/files/1/0714/0812/4117/files/Procan-Puppy-Food.jpg?v=1728814038",
+    "priceFrom": true
+  },
+  {
+    "id": 3,
+    "name": "Big Paw Adult Dog Food 3kg",
+    "price": 2200,
+    "image": "https://cdn.shopify.com/s/files/1/0714/0812/4117/files/Big-Paw-Adult-Dog-Food.png?v=1728811727",
+    "priceFrom": true
+  },
+  {
+    "id": 4,
+    "name": "Pet Nosh High Energy Dog Food",
+    "price": 2450,
+    "image": "https://cdn.shopify.com/s/files/1/0714/0812/4117/files/PetNoshDogFood.jpg?v=1759840315",
+    "priceFrom": true
+  },
+  {
+    "id": 5,
+    "name": "Puppy Paw Puppy Food 3kg",
+    "price": 2450,
+    "image": "https://cdn.shopify.com/s/files/1/0714/0812/4117/files/Puppy-Paw-Puppy-Food.jpg?v=1728814083",
+    "priceFrom": false
+  },
+  {
+    "id": 6,
+    "name": "Pick Pure Dog Food - Chicken, Beef & Rice - 3kg",
+    "price": 2000,
+    "image": "https://cdn.shopify.com/s/files/1/0714/0812/4117/files/PickPureDogFood.jpg?v=1738247168",
+    "priceFrom": false
+  },
+  {
+    "id": 7,
+    "name": "Nourvet Dog Food Chicken & Lamb",
+    "price": 2100,
+    "image": "https://cdn.shopify.com/s/files/1/0714/0812/4117/files/NourvetDogFood.jpg?v=1743242509",
+    "priceFrom": true
+  },
+  {
+    "id": 8,
+    "name": "Taste Of The Wild – High Prairie Puppy Formula",
+    "price": 5750,
+    "image": "https://cdn.shopify.com/s/files/1/0714/0812/4117/files/Taste-of-the-Wild-Puppy-Food.jpg?v=1728814996",
+    "priceFrom": true
+  },
+  {
+    "id": 9,
+    "name": "Procan Starter Food 4kg",
+    "price": 4500,
+    "image": "https://cdn.shopify.com/s/files/1/0714/0812/4117/files/Procan-Starter.jpg?v=1728814045",
+    "priceFrom": false
+  },
+  {
+    "id": 10,
+    "name": "Mera Wheat Free Poultry Puppy Food",
+    "price": 3900,
+    "image": "https://cdn.shopify.com/s/files/1/0714/0812/4117/files/Mera-Puppy-Wheat-Free-Poultry-Dog-Food.jpg?v=1728813339",
+    "priceFrom": true
+  },
+  {
+    "id": 11,
+    "name": "Big Paw High Energy Dog Food 20kg",
+    "price": 19500,
+    "image": "https://cdn.shopify.com/s/files/1/0714/0812/4117/files/Big-Paw-High-Energy.jpg?v=1728811735",
+    "priceFrom": false
+  },
+  {
+    "id": 12,
+    "name": "Royal Canin Maxi Puppy",
+    "price": 14500,
+    "image": "https://cdn.shopify.com/s/files/1/0714/0812/4117/files/900_19127.jpg?v=1793104854",
+    "priceFrom": true
+  },
+  {
+    "id": 13,
+    "name": "Reflex Adult Dog Food - Lamb & Rice",
+    "price": 4500,
+    "image": "https://cdn.shopify.com/s/files/1/0714/0812/4117/files/Reflex-Adult-Lamb-and-Rice.png?v=1728814156",
+    "priceFrom": true
+  },
+  {
+    "id": 14,
+    "name": "Calcium Chewing Bone for Dogs",
+    "price": 600,
+    "image": "https://cdn.shopify.com/s/files/1/0714/0812/4117/files/Calcium-Chewing-Bone-for-Dogs-Pack-of-3.jpg?v=1728812117",
+    "priceFrom": false
+  },
+  {
+    "id": 15,
+    "name": "Reflex Puppy Food - Beef & Rice",
+    "price": 3700,
+    "image": "https://cdn.shopify.com/s/files/1/0714/0812/4117/files/Reflex-Puppy-Food-Beef-and-Rice-1.png?v=1728814217",
+    "priceFrom": true
+  },
+  {
+    "id": 16,
+    "name": "Mera Dog Snacker Soft & Juicy Treats 200g",
+    "price": 950,
+    "image": "https://cdn.shopify.com/s/files/1/0714/0812/4117/files/image_1_9114839b-5aa4-458c-95ff-749190f1fe49.jpg?v=1792846032",
+    "priceFrom": false
+  },
+  {
+    "id": 17,
+    "name": "Royal Canin Maxi Starter",
+    "price": 13000,
+    "image": "https://cdn.shopify.com/s/files/1/0714/0812/4117/files/RoyalCaninMaxiStarter1.jpg?v=1732609603",
+    "priceFrom": true
+  },
+  {
+    "id": 18,
+    "name": "Royal Canin Maxi Adult Dog Food",
+    "price": 14500,
+    "image": "https://cdn.shopify.com/s/files/1/0714/0812/4117/files/image_23.jpg?v=1793098229",
+    "priceFrom": true
+  },
+  {
+    "id": 19,
+    "name": "Mera Wheat Free Poultry Adult Dog Food",
+    "price": 3800,
+    "image": "https://cdn.shopify.com/s/files/1/0714/0812/4117/files/Mera-Exklusiv-Wheat-Free-Adult-Dog-Food-Poultry-2kg.png?v=1728813333",
+    "priceFrom": true
+  },
+  {
+    "id": 20,
+    "name": "Reflex Puppy Food - Lamb & Rice",
+    "price": 3700,
+    "image": "https://cdn.shopify.com/s/files/1/0714/0812/4117/files/Reflex-Puppy-Food-Lamb-and-Rice-1.png?v=1728814227",
+    "priceFrom": true
+  },
+  {
+    "id": 21,
+    "name": "Diamond Natural's Breeder Formula Dog Food – Chicken & Rice – 20Kg",
+    "price": 32000,
+    "image": "https://cdn.shopify.com/s/files/1/0714/0812/4117/files/Diamond-Natural-Pro-Breeder-20kg-1.jpg?v=1728812518",
+    "priceFrom": false
+  },
+  {
+    "id": 22,
+    "name": "Petso All Life Stage Dog Food",
+    "price": 1100,
+    "image": "https://cdn.shopify.com/s/files/1/0714/0812/4117/files/Petso-All-Life-Stages-Dog-Food_67a31464-fa2b-4aa7-a599-0cfe4ef1da5e.jpg?v=1792762649",
+    "priceFrom": true
+  },
+  {
+    "id": 23,
+    "name": "Taste of the Wild Adult Wetland Formula 12kg",
+    "price": 25750,
+    "image": "https://cdn.shopify.com/s/files/1/0714/0812/4117/files/TasteoftheWildAdultWetlandFowls.jpg?v=1753779107",
+    "priceFrom": false
+  },
+  {
+    "id": 24,
+    "name": "King Premium Adult Dog Food Beef 20kg",
+    "price": 19500,
+    "image": "https://cdn.shopify.com/s/files/1/0714/0812/4117/files/King-Premium-Adult-Dog-Food.jpg?v=1728813000",
+    "priceFrom": false
+  },
+  {
+    "id": 25,
+    "name": "Petline Adult Dog Lamb & Rice 3kg",
+    "price": 5800,
+    "image": "https://cdn.shopify.com/s/files/1/0714/0812/4117/files/Petline_Adult_Dog_Lamb_Rice.jpg?v=1760012509",
+    "priceFrom": false
+  },
+  {
+    "id": 26,
+    "name": "Reflex Adult Dog Food - Lamb & Rice & Vegetable",
+    "price": 3700,
+    "image": "https://cdn.shopify.com/s/files/1/0714/0812/4117/files/Reflex-Adult-Dog-Food-Lamb-Rice-Vegetable-15kg.png?v=1728814164",
+    "priceFrom": true
+  },
+  {
+    "id": 27,
+    "name": "Royal Canin Hepatic Dry Dog Food 1.5 Kg",
+    "price": 10000,
+    "image": "https://cdn.shopify.com/s/files/1/0714/0812/4117/files/veterniray.jpg?v=1728814553",
+    "priceFrom": false
+  },
+  {
+    "id": 28,
+    "name": "Royal Canin Renal Dog Food",
+    "price": 5500,
+    "image": "https://cdn.shopify.com/s/files/1/0714/0812/4117/files/renal-dog.jpg?v=1728814694",
+    "priceFrom": false
+  },
+  {
+    "id": 29,
+    "name": "Megalac Puppy Milk Replacer 150g",
+    "price": 950,
+    "image": "https://cdn.shopify.com/s/files/1/0714/0812/4117/files/Megalac-Puppy-Milk-Replacer-1.jpg?v=1728813143",
+    "priceFrom": false
+  },
+  {
+    "id": 30,
+    "name": "Petline Puppy Lamb & Rice 3kg",
+    "price": 5800,
+    "image": "https://cdn.shopify.com/s/files/1/0714/0812/4117/files/PetlinePuppyLamb_Rice.jpg?v=1760012896",
+    "priceFrom": false
+  },
+  {
+    "id": 31,
+    "name": "Reflex Adult Dog Food High Energy - Beef & Rice 3kg",
+    "price": 3700,
+    "image": "https://cdn.shopify.com/s/files/1/0714/0812/4117/files/ReflexAdultDogFoodHighEnergy-Beef_Rice.jpg?v=1747144532",
+    "priceFrom": false
+  },
+  {
+    "id": 32,
+    "name": "Royal Canin Baby Dog Milk",
+    "price": 17500,
+    "image": "https://cdn.shopify.com/s/files/1/0714/0812/4117/files/Royal-Canin-Baby-Dog-Milk.jpg?v=1728814383",
+    "priceFrom": false
+  },
+  {
+    "id": 33,
+    "name": "Royal Canin Gastro Intestinal Adult for Dogs – 2 KG",
+    "price": 5500,
+    "image": "https://cdn.shopify.com/s/files/1/0714/0812/4117/files/gestrol.jpg?v=1728814474",
+    "priceFrom": false
+  },
+  {
+    "id": 34,
+    "name": "Royal Canin Renal Cat Food",
+    "price": 9500,
+    "image": "https://cdn.shopify.com/s/files/1/0714/0812/4117/files/royal-canin-renal-cat-food.jpg?v=1728814687",
+    "priceFrom": false
+  },
+  {
+    "id": 35,
+    "name": "Diamond Naturals Large Breed Puppy Formula Lamb And Rice Dog Food - 2 KG",
+    "price": 4400,
+    "image": "https://cdn.shopify.com/s/files/1/0714/0812/4117/files/Diamond-Puppy-Food-Large-Breed.png?v=1728812547",
+    "priceFrom": false
+  },
+  {
+    "id": 36,
+    "name": "DIAMOND Natural All Life Stages Dog Food Chicken And Rice Formula – 15 kg",
+    "price": 20500,
+    "image": "https://cdn.shopify.com/s/files/1/0714/0812/4117/files/Diamond-All-Life-Stage-Dog-Food.jpg?v=1728812510",
+    "priceFrom": false
+  },
+  {
+    "id": 37,
+    "name": "Woof Puppy Food – 3 KG",
+    "price": 1650,
+    "image": "https://cdn.shopify.com/s/files/1/0714/0812/4117/files/woof-puppy-food.jpg?v=1728815208",
+    "priceFrom": false
+  },
+  {
+    "id": 38,
+    "name": "Mera Puppy Turkey and Rice 4kg",
+    "price": 7000,
+    "image": "https://cdn.shopify.com/s/files/1/0714/0812/4117/files/Mera-Puppy-Turkey-and-Rice-4kg.png?v=1728813286",
+    "priceFrom": false
+  },
+  {
+    "id": 39,
+    "name": "Royal Canin Anallergenic Dog Food 3kg",
+    "price": 10000,
+    "image": "https://cdn.shopify.com/s/files/1/0714/0812/4117/files/Royal-Canin-Anallergenic-Dog-Food-3kg.jpg?v=1728814368",
+    "priceFrom": false
+  },
+  {
+    "id": 40,
+    "name": "Dr. Clauder's Puppy Milk Replacer 450g",
+    "price": 5250,
+    "image": "https://cdn.shopify.com/s/files/1/0714/0812/4117/files/Dr.-Clauders-Puppy-Milk-Plus.jpg?v=1728812720",
+    "priceFrom": false
+  }
+]

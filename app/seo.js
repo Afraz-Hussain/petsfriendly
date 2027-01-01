@@ -14,6 +14,7 @@ export const PAGES = {
   "/": ["PetsFriendly | Pet and Veterinary Products in Lahore", "Shop cat food, pet cages, birds, eggs and chicks, and veterinary tools in Lahore. See prices and order on WhatsApp."],
   "/shop": ["Pet Shop in Lahore", "Browse cat food, cages, birds and animals, eggs and chicks, and farm products. Order on WhatsApp."],
   "/shop/catfood": ["Cat Food in Lahore: Prices and Brands", "Compare dry food, jelly pouches and tins from Royal Canin, Mera, Petline, Reflex and Whiskas. See the price and order on WhatsApp."],
+  "/shop/dogfood": ["Dog Food in Lahore: Prices and Brands", "Compare dry food, jelly pouches and tins from Royal Canin, Mera, Petline, Reflex and Whiskas. See the price and order on WhatsApp."],
   "/shop/cage": ["Bird and Hen Cages in Lahore", "Cages for cockatiels, lovebirds, budgies, parakeets, finches and hens. Compare sizes and prices, then order on WhatsApp."],
   "/shop/pets-products": ["Birds and Animals for Sale in Lahore", "See the birds and animals available at PetsFriendly and ask about them on WhatsApp."],
   "/shop/farm-products": ["Famora Applicators and Tag Pens", "Famora applicators, tag pens and farm supplies at wholesale and retail prices. Ask about bulk orders on WhatsApp."],
